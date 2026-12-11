@@ -1,0 +1,52 @@
+{
+  "id": "designer-034",
+  "hero": "designer",
+  "world": 4,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#d4d7dc;color:#fff;font-weight:700;font-size:16px;padding:12px 22px;border-radius:10px\">Add to cart</div>",
+      "description": "Main button: Add to cart, white text on light gray (about 1.4 to 1). It works, it just looks disabled",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on light gray fails contrast, and it looks disabled, so people think they can't continue.",
+      "fix": "Use a strong, solid color for the main action."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Read our plant care guide</span></div>",
+      "description": "Sentence with an underlined blue link: Read our plant care guide",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Plants that are hard to kill</div>",
+      "description": "Heading: Plants that are hard to kill, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    }
+  ]
+}

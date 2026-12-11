@@ -1,0 +1,54 @@
+{
+  "id": "writer-043",
+  "hero": "writer",
+  "world": 5,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Read our plant care guide",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "(Marked as decorative, so screen readers skip it)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decorative art should be marked decorative. Nailed it."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "“Bar chart” names the thing but not the point. The whole reason the chart is on the slide is missing.",
+      "fix": "Add what the chart shows: the trend, the high point, the surprise."
+    }
+  ]
+}

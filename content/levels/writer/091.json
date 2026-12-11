@@ -1,0 +1,65 @@
+{
+  "id": "writer-091",
+  "hero": "writer",
+  "world": 10,
+  "number": 1,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Water when the top inch of soil is dry. That's it.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Field label",
+      "note": "The field only accepts MM/DD/YYYY, and nothing says so",
+      "kind": "field-label",
+      "text": "Birthday",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "People have to guess the format, then get rejected. If the field needs a format, the instructions have to say it up front.",
+      "fix": "“Birthday (MM/DD/YYYY).”"
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every plant ships in a reusable pot with care tips.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "A big monstera in a white pot next to a sunny window",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Field label",
+      "note": "For a phone number",
+      "kind": "field-label",
+      "text": "Info",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Info” could mean anything. Labels need to say what goes in the field.",
+      "fix": "“Phone number.”"
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Add to cart",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    }
+  ]
+}

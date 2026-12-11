@@ -1,0 +1,50 @@
+{
+  "id": "developer-094",
+  "hero": "developer",
+  "world": 10,
+  "number": 4,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<button type=\"submit\">Open an account</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<div id=\"toast\"></div>\n…\ntoast.textContent = \"Transfer scheduled\";",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.3",
+      "why": "The message shows up on screen, but the div isn't a live region, so screen readers never announce it.",
+      "fix": "Add role=\"status\" to the div."
+    },
+    {
+      "code": "<meta name=\"viewport\"\n  content=\"width=device-width, maximum-scale=1, user-scalable=no\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.4",
+      "why": "This blocks pinch zoom on phones. People who need bigger text are stuck at the size you picked.",
+      "fix": "Use content=\"width=device-width, initial-scale=1\" and nothing else."
+    },
+    {
+      "code": "<h1>Open a savings account</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    }
+  ]
+}

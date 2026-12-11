@@ -1,0 +1,62 @@
+{
+  "id": "designer-077",
+  "hero": "designer",
+  "world": 8,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#1f5f3a;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Add to cart</div>",
+      "description": "Main button: Add to cart, white text on forest green",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#ffd400;color:#b0172f;font-weight:900;font-size:22px;text-align:center;padding:10px\">20% off all ferns!</div></div>",
+      "description": "Big bright yellow banner that flashes on and off 6 times a second",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "2.3.1",
+      "why": "Flashing more than 3 times a second can trigger seizures. Nobody should ever have to look away from your design for safety.",
+      "fix": "Make it still. Use size, color, or position to get attention."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Plants that are hard to kill</div>",
+      "description": "Heading: Plants that are hard to kill, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:60px;border-radius:8px;background:linear-gradient(90deg,#e9e1ff,#ffe6d8)\"></div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">● ○ ○ ○</div></div>",
+      "description": "Carousel that slides to the next promo every 3 seconds, forever, with no pause button",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.2",
+      "why": "Moving content that starts on its own and lasts more than 5 seconds needs a way to pause it. Otherwise it pulls attention and moves before people finish reading.",
+      "fix": "Add a pause button, or don't auto-advance."
+    }
+  ]
+}

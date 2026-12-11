@@ -1,0 +1,50 @@
+{
+  "id": "developer-074",
+  "hero": "developer",
+  "world": 8,
+  "number": 4,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<button aria-hidden=\"true\" onclick=\"closeModal()\">Close</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "aria-hidden hides it from screen readers, but it can still get focus. Keyboard users land on a button that says nothing.",
+      "fix": "Remove aria-hidden=\"true\"."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<meta name=\"viewport\"\n  content=\"width=device-width, maximum-scale=1, user-scalable=no\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.4",
+      "why": "This blocks pinch zoom on phones. People who need bigger text are stuck at the size you picked.",
+      "fix": "Use content=\"width=device-width, initial-scale=1\" and nothing else."
+    }
+  ]
+}

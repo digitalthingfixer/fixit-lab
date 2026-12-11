@@ -1,0 +1,62 @@
+{
+  "id": "designer-084",
+  "hero": "designer",
+  "world": 9,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#0d3a6e;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Open an account</div>",
+      "description": "Main button: Open an account, white text on dark blue",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:80px;border-radius:8px;background:linear-gradient(135deg,#e9f2fb,#cfe3f5);padding:22px 14px;color:#fff;font-weight:700;font-size:18px\">Earn 4% for your first year</div></div>",
+      "description": "Photo of a pale sky with white text on top: Earn 4% for your first year. About 1.4 to 1 contrast",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky almost disappears. Large text needs at least 3 to 1, and this is way under.",
+      "fix": "Put the words on a solid dark band, or move them off the photo."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"display:inline-block;width:16px;height:16px;background:#d1d5db;margin-right:3px\"></span><span style=\"display:inline-block;width:16px;height:16px;background:#d1d5db;margin-right:3px\"></span><span style=\"display:inline-block;width:16px;height:16px;background:#d1d5db\"></span></div>",
+      "description": "Three tiny icon buttons, share, save and print, each 16 by 16 pixels and about 3 pixels apart",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.8",
+      "why": "Tiny targets crammed together are hard to hit with a finger, a tremor, or a head pointer. AA asks for at least 24 by 24 pixels, or enough space around each one.",
+      "fix": "Make each button at least 24 by 24 pixels. I like 44."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Your money is insured up to $250,000.</div>",
+      "description": "Body text in dark navy: Your money is insured up to $250,000.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    }
+  ]
+}

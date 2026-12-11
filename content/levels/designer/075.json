@@ -1,0 +1,62 @@
+{
+  "id": "designer-075",
+  "hero": "designer",
+  "world": 8,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:60px\"><span style=\"width:18px;height:40px;background:#2e9b47\"></span><span style=\"width:18px;height:58px;background:#d23a3a\"></span><span style=\"width:18px;height:30px;background:#2e9b47\"></span></div><div style=\"font-size:13px;color:#1b2a44\">■ green = on target · ■ red = missed</div></div>",
+      "description": "Bar chart where red bars mean missed target and green bars mean hit target, explained only by a color key",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "Color alone carries the meaning. Anyone who can't tell this red from this green gets nothing from the chart.",
+      "fix": "Label the bars directly, like “Hit” and “Missed,” or add a pattern to one set."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\"><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px;margin-bottom:4px\">⋮⋮ 1. Morning</div><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px\">⋮⋮ 2. Afternoon</div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">Drag to reorder</div></div>",
+      "description": "List you can only reorder by dragging the dotted handles. No buttons to move items",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.7",
+      "why": "Dragging is hard with a tremor, a head pointer, or one finger. If dragging does something, there has to be a single tap or click way too.",
+      "fix": "Add Move up and Move down buttons."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Your money is insured up to $250,000.</div>",
+      "description": "Body text in dark navy: Your money is insured up to $250,000.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Two people smiling at a laptop at their kitchen table</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#0d3a6e;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Open an account</div>",
+      "description": "Main button: Open an account, white text on dark blue",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    }
+  ]
+}

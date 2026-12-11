@@ -1,0 +1,62 @@
+{
+  "id": "designer-056",
+  "hero": "designer",
+  "world": 6,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#0d3a6e",
+  "deck": "Northwind Bank: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Interest rates at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Interest rates at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#0d3a6e\">Northwind Bank</div>",
+      "description": "Logo text in the corner: Northwind Bank, in dark blue",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#0d3a6e;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#0d3a6e;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#0d3a6e;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in dark blue with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"overflow:hidden;white-space:nowrap;background:#111827;color:#fff;padding:4px 8px;font-size:14px\">▶ BREAKING: record month ▶ New menu launches ▶ Record month ▶</div></div>",
+      "description": "News ticker along the bottom that scrolls sideways nonstop, with no way to pause it",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.2",
+      "why": "Constant motion pulls focus away from you and your slide. For people with ADHD (hi, it's me) it makes reading anything else nearly impossible.",
+      "fix": "Remove it, or let it stop after 5 seconds, or give people a pause button."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:repeating-linear-gradient(90deg,#fde047 0 30px,#111827 30px 60px)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Celebration GIF</div></div>",
+      "description": "Animated GIF of a strobing black and yellow celebration that flashes about 6 times a second",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "2.3.1",
+      "why": "Bright flashing more than 3 times a second can trigger seizures. This is the one rule where a mistake can actually hurt someone.",
+      "fix": "Swap it for a still image, or an animation that doesn't flash. Celebrate with confetti instead. I'm biased."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    }
+  ]
+}

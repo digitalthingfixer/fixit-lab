@@ -1,0 +1,53 @@
+{
+  "id": "writer-046",
+  "hero": "writer",
+  "world": 5,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#0d3a6e",
+  "deck": "Northwind Bank: year in review",
+  "parts": [
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Click here",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "When the deck is shared, “Click here” on its own doesn't say where it goes. Screen reader users often pull up a list of links, and it's a list of mysteries.",
+      "fix": "Make the link text say the destination: “Compare our savings accounts.”"
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of savings balance over 12 months. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Northwind Bank · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    }
+  ]
+}

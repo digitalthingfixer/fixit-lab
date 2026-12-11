@@ -1,0 +1,42 @@
+{
+  "id": "developer-046",
+  "hero": "developer",
+  "world": 5,
+  "number": 6,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<button class=\"icon-close\">\n  <svg viewBox=\"0 0 16 16\">…</svg>\n</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "It's an icon with no words and no aria-label. Screen readers announce “button” and nothing else.",
+      "fix": "Add aria-label=\"Close\", or visible text."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<h1>Open a savings account</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Northwind Bank\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    }
+  ]
+}

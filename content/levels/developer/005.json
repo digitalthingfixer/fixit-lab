@@ -1,0 +1,37 @@
+{
+  "id": "developer-005",
+  "hero": "developer",
+  "world": 1,
+  "number": 5,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "<html>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "3.1.1",
+      "why": "No lang attribute, so screen readers guess the language. Guess wrong and every word comes out in the wrong accent.",
+      "fix": "Use <html lang=\"en\">."
+    },
+    {
+      "code": "<a href=\"/care\">Read our plant care guide</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    }
+  ]
+}

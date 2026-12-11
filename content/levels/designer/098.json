@@ -1,0 +1,62 @@
+{
+  "id": "designer-098",
+  "hero": "designer",
+  "world": 10,
+  "number": 8,
+  "frame": "phone",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Body text in dark navy: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Meet our adoptable dogs</div>",
+      "description": "Heading: Meet our adoptable dogs, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:60px;border-radius:8px;background:linear-gradient(90deg,#e9e1ff,#ffe6d8)\"></div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">● ○ ○ ○</div></div>",
+      "description": "Carousel that slides to the next promo every 3 seconds, forever, with no pause button",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.2",
+      "why": "Moving content that starts on its own and lasts more than 5 seconds needs a way to pause it. Otherwise it pulls attention and moves before people finish reading.",
+      "fix": "Add a pause button, or don't auto-advance."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px\"><span style=\"background:#b0172f;color:#fff;font-weight:700;padding:6px 12px;border-radius:8px\">⏱ Cart expires in 0:59</span></div>",
+      "description": "Red countdown: cart expires in 59 seconds. When it hits zero, the cart empties, and there's no way to get more time",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.1",
+      "why": "A countdown punishes anyone who reads slowly, uses assistive tech, or gets interrupted.",
+      "fix": "Warn before time runs out and offer a “More time” button, or drop the limit."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text: Pawsome Rescue, in navy on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+/*
+ * Writer parts (block: .copy): each bit of copy drawn as the element it
+ * would really be: a heading, a link, a button, a field, a toast…
+ */
+.copy { display: block; }
+.copy__heading { display: block; font-size: 24px; font-weight: 800; }
+.copy__slide-title { display: block; font-size: 26px; font-weight: 800; }
+.copy__tab-title { display: block; }
+.copy__body { display: block; }
+.copy__link { color: #1a56b0; text-decoration: underline; }
+.copy__button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 700;
+}
+.copy__label { display: block; margin-bottom: 4px; font-size: 15px; font-weight: 700; }
+.copy__input {
+  display: block;
+  max-width: 320px;
+  height: 36px;
+  border: 2px solid #6b7280;
+  border-radius: 8px;
+  background: #fff;
+}
+.copy__input--error { margin-bottom: 4px; border-color: #b0172f; }
+.copy__error { display: block; color: #b0172f; font-size: 15px; font-weight: 700; }
+.copy__instructions { display: block; color: #374151; font-size: 15px; }
+.copy__toast {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #1b2a44;
+  color: #fff;
+  font-size: 15px;
+}
+.copy__bullets { display: block; padding-left: 4px; }
+.copy__bullet { display: list-item; margin-left: 20px; font-size: 18px; list-style: disc; }
+.copy__notes { display: block; font-size: 15px; }
+.copy__footer { display: block; color: #4b5563; font-size: 14px; }
+.copy__alt {
+  display: block;
+  margin-top: 6px;
+  padding: 4px 8px;
+  border-left: 4px solid #475569;
+  border-radius: 4px;
+  background: #eef2f7;
+  font-size: 14px;
+}
+/* Context the player needs, like "the field only accepts MM/DD/YYYY". */
+.copy__note {
+  display: block;
+  margin-top: 6px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #fff8db;
+  color: #4b5563;
+  font: italic 14px/1.35 var(--font-body);
+}
+
+/* ----- Stand-in pictures (block: .picture) ----- */
+.picture {
+  position: relative;
+  display: block;
+  height: 84px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #cfe3f5, #9fc3e6);
+}
+.picture--banner {
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 800;
+  text-align: center;
+}
+.picture--chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 8px 14px 0;
+  border-bottom: 2px solid #1b2a44;
+  border-radius: 0;
+  background: #fff;
+}
+.picture__bar { display: block; flex: 1; }
+.picture--decorative {
+  height: 18px;
+  border-radius: 99px;
+  background: repeating-linear-gradient(90deg, #c4b5fd 0 12px, transparent 12px 20px);
+}
+.picture--captcha {
+  display: grid;
+  place-items: center;
+  background: repeating-linear-gradient(45deg, #e2e8f0 0 6px, #cbd5e1 6px 12px);
+  color: #475569;
+  font: italic 900 30px Georgia, serif;
+  letter-spacing: 8px;
+  transform: skewX(-8deg);
+}
+.picture--quote {
+  display: grid;
+  place-items: center;
+  background: #fef3c7;
+  color: #1b2a44;
+  font: italic 700 20px Georgia, serif;
+}
+.picture--video {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: auto;
+  min-height: 96px;
+  background: #1f2937;
+  color: #fff;
+}
+.picture__play { position: absolute; top: 18px; left: 50%; font-size: 22px; transform: translateX(-50%); }
+.picture__captions { margin-top: 52px; padding: 6px 10px; background: #000; color: #fff; font-size: 14px; }

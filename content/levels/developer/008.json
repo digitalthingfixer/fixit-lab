@@ -1,0 +1,37 @@
+{
+  "id": "developer-008",
+  "hero": "developer",
+  "world": 1,
+  "number": 8,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<video src=\"saving-tips.mp4\" autoplay loop></video>",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.4.2",
+      "why": "It plays sound on its own, forever, with no controls. That talks right over screen readers, and there's no way to stop it.",
+      "fix": "Remove autoplay and add controls, or start it muted."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Northwind Bank\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<button type=\"submit\">Open an account</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    }
+  ]
+}

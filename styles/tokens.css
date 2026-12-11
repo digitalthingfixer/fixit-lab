@@ -1,0 +1,68 @@
+/*
+ * Design tokens: Pixel Lab Overworld colors, fonts and shadows.
+ * Light mode is the default; dark mode applies when <html data-theme="dark">
+ * (set from the sun/moon toggle, or from the device setting on first visit).
+ */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f9ff;
+  --ink: #1b2a44;
+  --muted: #4b5b75;
+  --panel: #ffffff;
+  --line: #d6e6f7;
+  --btnline: #6b82a3;
+  --soft: #eaf4ff;
+  --band: #cfe5ff;
+  --onband: #0d3a6e;
+  --bandEdge: #3f7fcf;
+  --parch: #fffdf7;
+  --wood: #e8c9a8;
+  --sky: #d4ecff;
+  --hill: #d9f2dc;
+  --accent: #b5ecb0;
+  --accentInk: #173f22;
+  --accentEdge: #3f8a52;
+  --accentHover: #c6f2c1;
+  --accentShadow: #8fcf94;
+  --danger: #b0172f;
+  --dangerFill: #ffe3e8;
+  --focus: #1f63b8;
+  --heart: #e5484d;
+  --violet: #7232ae;
+  --shadow-card: 0 8px 20px rgba(90, 110, 170, 0.12);
+  --shadow-note: 0 12px 26px rgba(90, 110, 170, 0.12);
+  --shadow-hud: 0 8px 24px rgba(90, 110, 170, 0.12);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #141c33;
+  --ink: #eef3ff;
+  --muted: #bcc8e2;
+  --panel: #1c2742;
+  --line: #33446a;
+  --btnline: #8094bd;
+  --soft: #232f52;
+  --band: #2c4a7c;
+  --onband: #ffffff;
+  --bandEdge: #9cc8ff;
+  --parch: #202c4a;
+  --wood: #7a6a8f;
+  --sky: #1e2c52;
+  --hill: #2f5049;
+  --danger: #ff9fb0;
+  --dangerFill: #4a2233;
+  --focus: #a9d6ff;
+  --violet: #dab2ff;
+  --shadow-card: 0 8px 20px rgba(0, 0, 0, 0.3);
+  --shadow-note: 0 12px 26px rgba(0, 0, 0, 0.3);
+  --shadow-hud: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+:root {
+  --font-head: "Nunito", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --page-width: 1200px;
+  --gutter: max(3vw, 16px);
+}

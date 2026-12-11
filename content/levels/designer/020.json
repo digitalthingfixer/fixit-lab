@@ -1,0 +1,45 @@
+{
+  "id": "designer-020",
+  "hero": "designer",
+  "world": 2,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">A big monstera in a white pot next to a sunny window</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Read our plant care guide</span></div>",
+      "description": "Sentence with an underlined blue link: Read our plant care guide",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Tap the <b>round icon</b> to save your progress.</div>",
+      "description": "Instructions: Tap the round icon to save your progress",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.3",
+      "why": "It only works if you can see shapes. Screen reader users don't hear “round,” and the icon might not even be round on every screen.",
+      "fix": "Name the control: “Select Save to save your progress.”"
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    }
+  ]
+}

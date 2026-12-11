@@ -1,0 +1,46 @@
+{
+  "id": "writer-018",
+  "hero": "writer",
+  "world": 2,
+  "number": 8,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Compare our savings accounts",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "Your routing number should be 9 digits. Check the bottom of a check.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    },
+    {
+      "label": "Body text",
+      "note": "The page has an audio-only podcast and no transcript",
+      "kind": "body",
+      "text": "Listen to episode 12 above!",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.1",
+      "why": "Audio with no transcript locks out people who are Deaf or hard of hearing, and anyone who can't play sound right now.",
+      "fix": "Post a transcript right under the player."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Open a savings account · Northwind Bank",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    }
+  ]
+}

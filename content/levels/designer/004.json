@@ -1,0 +1,45 @@
+{
+  "id": "designer-004",
+  "hero": "designer",
+  "world": 1,
+  "number": 4,
+  "frame": "browser",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every talk has live captions and a sign language interpreter.</div>",
+      "description": "Body text in dark navy: Every talk has live captions and a sign language interpreter.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#5b21b6;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Get tickets</div>",
+      "description": "Main button: Get tickets, white text on deep purple",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:80px;border-radius:8px;background:linear-gradient(135deg,#e9f2fb,#cfe3f5);padding:22px 14px;color:#fff;font-weight:700;font-size:18px\">Early bird ends Friday</div></div>",
+      "description": "Photo of a pale sky with white text on top: Early bird ends Friday. About 1.4 to 1 contrast",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky almost disappears. Large text needs at least 3 to 1, and this is way under.",
+      "fix": "Put the words on a solid dark band, or move them off the photo."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "developer-097",
+  "hero": "developer",
+  "world": 10,
+  "number": 7,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<title>Order ahead · Bean Scene Café</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<button aria-label=\"Submit form\">Order now</button>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.3",
+      "why": "Voice control users say “Order now” because that's what they see, but the button's real name is “Submit form,” so nothing happens.",
+      "fix": "Remove the aria-label, or make it start with the visible words."
+    },
+    {
+      "code": "<tr><td><b>Plan</b></td><td><b>Price</b></td></tr>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.3.1",
+      "why": "The header row is just bold cells. Screen readers can't tell which header goes with each value.",
+      "fix": "Use <th scope=\"col\"> for header cells."
+    }
+  ]
+}

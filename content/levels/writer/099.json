@@ -1,0 +1,64 @@
+{
+  "id": "writer-099",
+  "hero": "writer",
+  "world": 10,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#0d3a6e",
+  "deck": "Northwind Bank: year in review",
+  "parts": [
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Northwind Bank · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Savings balance over 12 months: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Compare our savings accounts",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "chart.png",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "A file name isn't a description. Someone who can't see the chart gets nothing from it.",
+      "fix": "Say the takeaway: “Bar chart of savings balance over 12 months. The bars climb steadily and peak in the final month.”"
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "Purple swoosh graphic decorative element image",
+      "image": "decorative",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.1.1",
+      "why": "Screen readers read this out loud on every slide. It's noise, and it buries the good stuff.",
+      "fix": "Mark the swoosh as decorative so screen readers skip it."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "developer-052",
+  "hero": "developer",
+  "world": 6,
+  "number": 2,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "<html>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "3.1.1",
+      "why": "No lang attribute, so screen readers guess the language. Guess wrong and every word comes out in the wrong accent.",
+      "fix": "Use <html lang=\"en\">."
+    },
+    {
+      "code": "if (!valid) {\n  badge.style.borderColor = \"red\";\n}\n// that's the only thing that happens on an error",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "3.3.1",
+      "why": "When the input is wrong, the only sign is a red border. No words say what's wrong, and lots of people can't see the red.",
+      "fix": "Show a text error next to the field and link it with aria-describedby."
+    },
+    {
+      "code": "<title>Tickets · PixelConf 2027</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<h1>Get your ticket</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    }
+  ]
+}

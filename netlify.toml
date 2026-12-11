@@ -1,0 +1,4 @@
+# Netlify: build the static site and publish the /out folder.
+[build]
+  command = "npm run build"
+  publish = "out"

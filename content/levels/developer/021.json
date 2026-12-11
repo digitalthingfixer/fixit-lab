@@ -1,0 +1,42 @@
+{
+  "id": "developer-021",
+  "hero": "developer",
+  "world": 3,
+  "number": 1,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "<h1>Meet our adoptable dogs</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<title>Adopt a dog · Pawsome Rescue</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<img src=\"biscuit.jpg\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "There's no alt attribute at all, so lots of screen readers read the file name out loud instead. Any image that means something needs a text alternative.",
+      "fix": "Add alt text that says what matters: alt=\"Biscuit, a scruffy tan terrier, sitting in the grass\"."
+    }
+  ]
+}

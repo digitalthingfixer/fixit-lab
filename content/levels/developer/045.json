@@ -1,0 +1,42 @@
+{
+  "id": "developer-045",
+  "hero": "developer",
+  "world": 5,
+  "number": 5,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<title>Adopt a dog · Pawsome Rescue</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<html>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "3.1.1",
+      "why": "No lang attribute, so screen readers guess the language. Guess wrong and every word comes out in the wrong accent.",
+      "fix": "Use <html lang=\"en\">."
+    },
+    {
+      "code": "<h1>Meet our adoptable dogs</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "designer-047",
+  "hero": "designer",
+  "world": 5,
+  "number": 7,
+  "frame": "browser",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Get your ticket</div>",
+      "description": "Heading: Get your ticket, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1b2a44\">See the full schedule</span> anytime.</div>",
+      "description": "Sentence where “See the full schedule” is a link, but it looks exactly like the text around it: same dark color, no underline",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If a link looks like plain text, nobody knows it's there. Links in text need an underline, or a color that stands out by 3 to 1 plus another cue on hover and focus.",
+      "fix": "Underline links in body text."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#5b21b6;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Get tickets</div>",
+      "description": "Main button: Get tickets, white text on deep purple",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#5b21b6\">PixelConf 2027</div>",
+      "description": "Logo text: PixelConf 2027, in deep purple on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    }
+  ]
+}

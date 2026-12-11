@@ -1,0 +1,20 @@
+{
+  "name": "fixit-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fix-It Lab: learn WCAG 2.2 by fixing hot-mess web pages, apps, slides and code.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx serve out",
+    "check-levels": "node scripts/check-levels.mjs"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.2.0",
+    "@fontsource/nunito": "^5.2.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

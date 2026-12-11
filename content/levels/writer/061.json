@@ -1,0 +1,64 @@
+{
+  "id": "writer-061",
+  "hero": "writer",
+  "world": 7,
+  "number": 1,
+  "frame": "browser",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Get your ticket",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Required fields are shown in red.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If red is the only signal, people who can't see red, and screen reader users, can't tell which fields are required.",
+      "fix": "Add “(required)” to each required field's label."
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every talk has live captions and a sign language interpreter.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Session added to your schedule ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Link",
+      "note": "On its own line, nothing around it",
+      "kind": "link",
+      "text": "Click here",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "“Click here” on its own says nothing about where it goes. Screen reader users often pull up a list of just the links.",
+      "fix": "Say the destination: “See the full schedule”."
+    }
+  ]
+}

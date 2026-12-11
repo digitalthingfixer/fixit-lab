@@ -1,0 +1,45 @@
+{
+  "id": "writer-019",
+  "hero": "writer",
+  "world": 2,
+  "number": 9,
+  "frame": "slide",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#5b21b6",
+  "deck": "PixelConf 2027: year in review",
+  "parts": [
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "Captions are on, and they match every word spoken.",
+      "isProblem": false,
+      "whyItsFine": "Accurate captions. People who are Deaf or hard of hearing get the whole story."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Attendance by year: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "YoY CAGR beat the KPI per the OKRs.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.4",
+      "why": "Four abbreviations in one line. Anyone new to the team, or reading in a second language, is lost.",
+      "fix": "Spell them out the first time, or just say it plainly: “We grew faster than our goal.”"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "developer-090",
+  "hero": "developer",
+  "world": 9,
+  "number": 10,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "<title>Tickets · PixelConf 2027</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<button aria-hidden=\"true\" onclick=\"closeModal()\">Close</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "aria-hidden hides it from screen readers, but it can still get focus. Keyboard users land on a button that says nothing.",
+      "fix": "Remove aria-hidden=\"true\"."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<a href=\"/cart\" tabindex=\"3\">Cart</a>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.3",
+      "why": "A positive tabindex yanks this link out of order, so focus jumps around the page and loses people.",
+      "fix": "Remove tabindex=\"3\" and let the page order decide."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "writer-007",
+  "hero": "writer",
+  "world": 1,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Start an adoption",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Meet our adoptable dogs",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Adopt a dog · Pawsome Rescue",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Submit your HV form and ACO ref. before the M&G.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.4",
+      "why": "Unexplained abbreviations lock out anyone who doesn't already know them. This one is Level AAA, but it's a cheap fix.",
+      "fix": "Spell each one out the first time, or swap it for plain words."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "developer-030",
+  "hero": "developer",
+  "world": 3,
+  "number": 10,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<button aria-hidden=\"true\" onclick=\"closeModal()\">Close</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "aria-hidden hides it from screen readers, but it can still get focus. Keyboard users land on a button that says nothing.",
+      "fix": "Remove aria-hidden=\"true\"."
+    },
+    {
+      "code": "<title>Order ahead · Bean Scene Café</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    }
+  ]
+}

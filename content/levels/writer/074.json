@@ -1,0 +1,65 @@
+{
+  "id": "writer-074",
+  "hero": "writer",
+  "world": 8,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every dog is vaccinated and microchipped before going home.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Alt text for a banner that reads “Adoption fees waived this weekend”",
+      "kind": "alt-text",
+      "text": "banner",
+      "image": "banner",
+      "imageText": "Adoption fees waived this weekend",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The banner's whole point is the words on it, and the alt text skips them.",
+      "fix": "Use the banner's words: “Adoption fees waived this weekend”."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read the adoption checklist",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Field label",
+      "note": "For a phone number",
+      "kind": "field-label",
+      "text": "Info",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Info” could mean anything. Labels need to say what goes in the field.",
+      "fix": "“Phone number.”"
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Start an adoption",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Adopt a dog · Pawsome Rescue",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    }
+  ]
+}

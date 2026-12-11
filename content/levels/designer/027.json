@@ -1,0 +1,52 @@
+{
+  "id": "designer-027",
+  "hero": "designer",
+  "world": 3,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1b2a44\">Compare our savings accounts</span> anytime.</div>",
+      "description": "Sentence where “Compare our savings accounts” is a link, but it looks exactly like the text around it: same dark color, no underline",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If a link looks like plain text, nobody knows it's there. Links in text need an underline, or a color that stands out by 3 to 1 plus another cue on hover and focus.",
+      "fix": "Underline links in body text."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Two people smiling at a laptop at their kitchen table</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#0d3a6e\">Northwind Bank</div>",
+      "description": "Logo text: Northwind Bank, in dark blue on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    }
+  ]
+}

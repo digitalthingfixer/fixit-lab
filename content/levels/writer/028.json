@@ -1,0 +1,52 @@
+{
+  "id": "writer-028",
+  "hero": "writer",
+  "world": 3,
+  "number": 8,
+  "frame": "phone",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Choose a ticket. You can switch workshops until March 1.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Get tickets",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Registration constitutes acceptance of all policies, including but not limited to those pertaining to photography, recording, and the non-transferability of credentials, as amended from time to time.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.5",
+      "why": "This needs way more than a lower secondary reading level. This rule is Level AAA, but a plain-language version helps everyone.",
+      "fix": "Add a plain summary above it, in short sentences."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "See the full schedule",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Session added to your schedule ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    }
+  ]
+}

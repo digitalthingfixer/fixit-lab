@@ -1,0 +1,53 @@
+{
+  "id": "writer-022",
+  "hero": "writer",
+  "world": 3,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "It takes about 10 minutes. Have your ID nearby.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Transfer scheduled ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "IMG_4021_bank_final.jpg",
+      "image": "photo",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "A file name isn't a description. Screen reader users get a string of numbers instead of the photo.",
+      "fix": "Describe what matters: “Two people smiling at a laptop at their kitchen table”."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Social Security number",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Open an account",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    }
+  ]
+}

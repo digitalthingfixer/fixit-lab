@@ -1,0 +1,50 @@
+{
+  "id": "developer-063",
+  "hero": "developer",
+  "world": 7,
+  "number": 3,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<select onchange=\"location = this.value\">",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.2",
+      "why": "Picking an option loads a new page right away. Keyboard users arrowing through the list get thrown to the first page they touch.",
+      "fix": "Add a Go button, and only navigate when it's pressed."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<input type=\"text\" id=\"name\">\n<!-- that's the whole field. No label anywhere. -->",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "Nothing labels this field, so it has no name. Screen readers just say “edit text,” and nobody knows what to type.",
+      "fix": "Add <label for=\"name\">Name for the cup</label> above it."
+    }
+  ]
+}

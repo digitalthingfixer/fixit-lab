@@ -1,0 +1,37 @@
+{
+  "id": "developer-001",
+  "hero": "developer",
+  "world": 1,
+  "number": 1,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<img src=\"latte-art.jpg\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "There's no alt attribute at all, so lots of screen readers read the file name out loud instead. Any image that means something needs a text alternative.",
+      "fix": "Add alt text that says what matters: alt=\"Barista pouring a leaf pattern into an oat latte\"."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<a href=\"/menu\">See the full menu</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    }
+  ]
+}

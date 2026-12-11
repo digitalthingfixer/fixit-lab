@@ -1,0 +1,45 @@
+{
+  "id": "designer-013",
+  "hero": "designer",
+  "world": 2,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#0d3a6e",
+  "deck": "Northwind Bank: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Northwind Bank · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Northwind Bank, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Interest rates at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Interest rates at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:65%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:90%;background:#e8ebef;border:0\"></div></div></div>",
+      "description": "Bar chart with very pale gray bars on white, about 1.2 to 1, and no values written anywhere",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.11",
+      "why": "The bars are the information, and you can barely see them. Graphics people need to understand need 3 to 1 against what's around them.",
+      "fix": "Use a darker fill, add an outline, and write the values on the bars."
+    }
+  ]
+}

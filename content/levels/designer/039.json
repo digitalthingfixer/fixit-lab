@@ -1,0 +1,52 @@
+{
+  "id": "designer-039",
+  "hero": "designer",
+  "world": 4,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#1f5f3a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#1f5f3a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#1f5f3a;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in forest green with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Low light picks at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Low light picks at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#c3c8d0\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in pale gray on white, about 1.7 to 1: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "Pale gray looks elegant on your laptop and invisible from the back row. Text needs at least 4.5 to 1, or 3 to 1 when it's large.",
+      "fix": "Use dark gray or navy for every bullet."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Fern & Fig · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Fern & Fig, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">A big monstera in a white pot next to a sunny window</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    }
+  ]
+}

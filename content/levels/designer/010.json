@@ -1,0 +1,45 @@
+{
+  "id": "designer-010",
+  "hero": "designer",
+  "world": 1,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text: Fern & Fig, in forest green on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every plant ships in a reusable pot with care tips.</div>",
+      "description": "Body text in dark navy: Every plant ships in a reusable pot with care tips.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#222;color:#fff;font-size:14px;padding:12px\">🍪 We use cookies. This bar is stuck here. <u>OK</u></div></div>",
+      "description": "Cookie banner stuck to the bottom of the screen. When you Tab down the page, it completely covers the link that has focus",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.11",
+      "why": "At AA, the thing with keyboard focus can't be completely hidden by stuff you added, like a sticky banner.",
+      "fix": "Let people close the banner, and leave room so focused items scroll clear of it."
+    }
+  ]
+}

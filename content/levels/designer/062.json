@@ -1,0 +1,62 @@
+{
+  "id": "designer-062",
+  "hero": "designer",
+  "world": 7,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px\"><span style=\"background:#b0172f;color:#fff;font-weight:700;padding:6px 12px;border-radius:8px\">⏱ Cart expires in 0:59</span></div>",
+      "description": "Red countdown: cart expires in 59 seconds. When it hits zero, the cart empties, and there's no way to get more time",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.1",
+      "why": "A countdown punishes anyone who reads slowly, uses assistive tech, or gets interrupted.",
+      "fix": "Warn before time runs out and offer a “More time” button, or drop the limit."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every plant ships in a reusable pot with care tips.</div>",
+      "description": "Body text in dark navy: Every plant ships in a reusable pot with care tips.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Read our plant care guide</span></div>",
+      "description": "Sentence with an underlined blue link: Read our plant care guide",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44;line-height:1.8\"><div><span style=\"display:inline-block;width:12px;height:12px;border-radius:50%;background:#2e9b47\"></span> Order 1042</div><div><span style=\"display:inline-block;width:12px;height:12px;border-radius:50%;background:#d23a3a\"></span> Order 1043</div></div>",
+      "description": "List of orders with a green dot or a red dot next to each, and no words for the status",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "The dot color is the only clue. About 1 in 12 men can't easily tell this red from this green.",
+      "fix": "Add the status in words, like “Ready” and “Delayed,” and maybe ✓ and ✕."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text: Fern & Fig, in forest green on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    }
+  ]
+}

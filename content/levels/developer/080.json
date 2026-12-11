@@ -1,0 +1,50 @@
+{
+  "id": "developer-080",
+  "hero": "developer",
+  "world": 8,
+  "number": 10,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<title>Open a savings account · Northwind Bank</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "setTimeout(endSession, 120000);\n// 2 minutes, then everything is cleared. No warning.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.1",
+      "why": "Two minutes, no warning, no way to ask for more time. Slow readers and screen reader users lose everything.",
+      "fix": "Warn before time runs out and let people extend it, or remove the limit."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<button aria-label=\"Submit form\">Open an account</button>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.3",
+      "why": "Voice control users say “Open an account” because that's what they see, but the button's real name is “Submit form,” so nothing happens.",
+      "fix": "Remove the aria-label, or make it start with the visible words."
+    }
+  ]
+}

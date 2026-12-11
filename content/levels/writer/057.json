@@ -1,0 +1,63 @@
+{
+  "id": "writer-057",
+  "hero": "writer",
+  "world": 6,
+  "number": 7,
+  "frame": "browser",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Required fields are shown in red.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If red is the only signal, people who can't see red, and screen reader users, can't tell which fields are required.",
+      "fix": "Add “(required)” to each required field's label."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "See the full schedule",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Field label",
+      "note": "For a phone number",
+      "kind": "field-label",
+      "text": "Info",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Info” could mean anything. Labels need to say what goes in the field.",
+      "fix": "“Phone number.”"
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Get tickets",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Tickets · PixelConf 2027",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Get your ticket",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    }
+  ]
+}

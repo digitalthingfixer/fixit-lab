@@ -1,0 +1,145 @@
+/*
+ * HUD (block: .hud): the sticky top bar.
+ * On phones (under 760px) it shrinks to one row and the nav + settings
+ * fold into a menu, opened with .hud__menu-button (.hud--menu-open).
+ */
+.hud {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 2px solid var(--line);
+  background: color-mix(in srgb, var(--panel) 88%, transparent);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-hud);
+}
+
+.hud__bar,
+.hud__menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 10px var(--gutter);
+}
+.hud__menu { padding-top: 0; }
+
+.hud__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: auto;
+  color: var(--ink);
+  font: 900 24px/1.1 var(--font-head);
+  text-decoration: none;
+}
+.hud__brand-image {
+  width: 44px;
+  height: 44px;
+  border: 3px solid var(--panel);
+  border-radius: 50%;
+  background: var(--sky);
+  box-shadow: 0 0 0 3px var(--bandEdge);
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+
+.hud__stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.hud__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.hud__menu-button { display: none; }
+
+/* ----- Phones ----- */
+@media (max-width: 760px) {
+  .hud__bar { gap: 6px 12px; padding: 8px 14px; }
+  .hud__brand { margin-right: 0; }
+  .hud__brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .hud__brand-image { width: 36px; height: 36px; }
+  .hud__stats { flex: 1; gap: 4px 12px; font-size: 14px; }
+  .hud__menu-button { display: inline-flex; margin-left: auto; }
+  .hud__menu { display: none; padding: 4px 14px 12px; }
+  .hud--menu-open .hud__menu { display: flex; }
+  .hud__tools { margin-left: 0; }
+}
+
+/* ----- Game area links (block: .nav) ----- */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.nav__link[aria-current="page"] {
+  border-color: var(--bandEdge);
+  background: var(--band);
+  color: var(--onband);
+}
+.nav__link[aria-current="page"]::before { content: "▸\00a0"; }
+
+/* ----- One counter: icon + number + label (block: .stat) ----- */
+.stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.stat__icon { width: 24px; height: 24px; image-rendering: pixelated; }
+.stat__short { display: none; }
+
+@media (max-width: 760px) {
+  .stat__icon { width: 18px; height: 18px; }
+  .stat { gap: 4px; }
+  .hearts__heart { width: 14px; height: 13px; }
+  /* Phones show "5/5" and "15"; the words stay for screen readers. */
+  .stat__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .stat__short { display: inline; }
+}
+
+/* ----- Hearts (block: .hearts) ----- */
+.hearts { display: inline-flex; gap: 3px; }
+.hearts__heart {
+  display: inline-block;
+  width: 18px;
+  height: 16px;
+  background: var(--heart);
+  clip-path: polygon(0 25%, 25% 0, 50% 25%, 75% 0, 100% 25%, 100% 55%, 50% 100%, 0 55%);
+}
+.hearts__heart--empty { background: var(--btnline); opacity: 0.45; }
+
+/* ----- Signed-in line (block: .account) ----- */
+.account {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+}

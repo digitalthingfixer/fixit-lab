@@ -1,0 +1,54 @@
+{
+  "id": "writer-031",
+  "hero": "writer",
+  "world": 4,
+  "number": 1,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Start an adoption",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every dog is vaccinated and microchipped before going home.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Biscuit, a scruffy tan terrier, sitting in the grass",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Field label",
+      "note": "The field only accepts MM/DD/YYYY, and nothing says so",
+      "kind": "field-label",
+      "text": "Birthday",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "People have to guess the format, then get rejected. If the field needs a format, the instructions have to say it up front.",
+      "fix": "“Birthday (MM/DD/YYYY).”"
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read the adoption checklist",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "developer-022",
+  "hero": "developer",
+  "world": 3,
+  "number": 2,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<a href=\"/savings\">Compare our savings accounts</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<div class=\"btn\" onclick=\"openAccount()\">Open an account</div>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.1.1",
+      "why": "A div with a click handler can't get keyboard focus, and it doesn't say it's a button. Keyboard users can't reach it at all.",
+      "fix": "Use a real <button type=\"button\">Open an account</button>."
+    }
+  ]
+}

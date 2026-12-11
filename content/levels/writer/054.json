@@ -1,0 +1,64 @@
+{
+  "id": "writer-054",
+  "hero": "writer",
+  "world": 6,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "All SKUs ship FOB; see the SLA in the T&Cs.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.4",
+      "why": "Unexplained abbreviations lock out anyone who doesn't already know them. This one is Level AAA, but it's a cheap fix.",
+      "fix": "Spell each one out the first time, or swap it for plain words."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Order ahead for pickup",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your order ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name for the cup",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Alt text for a banner that reads “Free pastry with any latte today”",
+      "kind": "alt-text",
+      "text": "banner",
+      "image": "banner",
+      "imageText": "Free pastry with any latte today",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The banner's whole point is the words on it, and the alt text skips them.",
+      "fix": "Use the banner's words: “Free pastry with any latte today”."
+    },
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "Add a phone number, like 512-555-0134, so we can text you.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    }
+  ]
+}

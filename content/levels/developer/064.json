@@ -1,0 +1,50 @@
+{
+  "id": "developer-064",
+  "hero": "developer",
+  "world": 7,
+  "number": 4,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "a:focus, button:focus {\n  outline: none;\n}",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.7",
+      "why": "This deletes the focus ring and puts nothing back. Keyboard users can't see where they are on the page.",
+      "fix": "Delete it, or replace it with a strong :focus-visible style."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Pawsome Rescue\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "setTimeout(endSession, 120000);\n// 2 minutes, then everything is cleared. No warning.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.1",
+      "why": "Two minutes, no warning, no way to ask for more time. Slow readers and screen reader users lose everything.",
+      "fix": "Warn before time runs out and let people extend it, or remove the limit."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    }
+  ]
+}

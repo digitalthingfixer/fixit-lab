@@ -1,0 +1,62 @@
+{
+  "id": "designer-067",
+  "hero": "designer",
+  "world": 7,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#1f5f3a;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Add to cart</div>",
+      "description": "Main button: Add to cart, white text on forest green",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Plants that are hard to kill</div>",
+      "description": "Heading: Plants that are hard to kill, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1b2a44\">Read our plant care guide</span> anytime.</div>",
+      "description": "Sentence where “Read our plant care guide” is a link, but it looks exactly like the text around it: same dark color, no underline",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If a link looks like plain text, nobody knows it's there. Links in text need an underline, or a color that stands out by 3 to 1 plus another cue on hover and focus.",
+      "fix": "Underline links in body text."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"display:inline-block;width:16px;height:16px;background:#d1d5db;margin-right:3px\"></span><span style=\"display:inline-block;width:16px;height:16px;background:#d1d5db;margin-right:3px\"></span><span style=\"display:inline-block;width:16px;height:16px;background:#d1d5db\"></span></div>",
+      "description": "Three tiny icon buttons, share, save and print, each 16 by 16 pixels and about 3 pixels apart",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.8",
+      "why": "Tiny targets crammed together are hard to hit with a finger, a tremor, or a head pointer. AA asks for at least 24 by 24 pixels, or enough space around each one.",
+      "fix": "Make each button at least 24 by 24 pixels. I like 44."
+    }
+  ]
+}

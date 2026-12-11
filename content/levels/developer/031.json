@@ -1,0 +1,42 @@
+{
+  "id": "developer-031",
+  "hero": "developer",
+  "world": 4,
+  "number": 1,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<h1>Meet our adoptable dogs</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<a href=\"/adopt.pdf\">Click here</a>",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "“Click here” doesn't say where it goes, and nothing around it does either. Screen reader users who list the links get a pile of mystery.",
+      "fix": "Say the destination: <a href=\"/adopt.pdf\">Read the adoption checklist (PDF)</a>."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Pawsome Rescue\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<button type=\"submit\">Start an adoption</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    }
+  ]
+}

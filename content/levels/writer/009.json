@@ -1,0 +1,46 @@
+{
+  "id": "writer-009",
+  "hero": "writer",
+  "world": 1,
+  "number": 9,
+  "frame": "slide",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#5b21b6",
+  "deck": "PixelConf 2027: year in review",
+  "parts": [
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "Captions are on, and they match every word spoken.",
+      "isProblem": false,
+      "whyItsFine": "Accurate captions. People who are Deaf or hard of hearing get the whole story."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "“Bar chart” names the thing but not the point. The whole reason the chart is on the slide is missing.",
+      "fix": "Add what the chart shows: the trend, the high point, the surprise."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    }
+  ]
+}

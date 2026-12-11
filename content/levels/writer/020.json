@@ -1,0 +1,46 @@
+{
+  "id": "writer-020",
+  "hero": "writer",
+  "world": 2,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "ZIP code",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Captions for a 2-minute talking video",
+      "kind": "captions",
+      "text": "[upbeat music] … [applause]",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "Someone talks for two minutes, and the captions only list sounds. Captions have to include the words people say.",
+      "fix": "Caption every spoken word, plus the sounds that matter."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "A big monstera in a white pot next to a sunny window",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Water when the top inch of soil is dry. That's it.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    }
+  ]
+}

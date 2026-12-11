@@ -1,0 +1,46 @@
+{
+  "id": "writer-012",
+  "hero": "writer",
+  "world": 2,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Start an adoption",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Biscuit, a scruffy tan terrier, sitting in the grass",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Meet our adoptable dogs",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Order status: 🟢",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "A green circle is the whole message. Screen readers say “green circle,” and lots of people can't tell green from red.",
+      "fix": "Say it in words: “Order status: Ready for pickup.”"
+    }
+  ]
+}

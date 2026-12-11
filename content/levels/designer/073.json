@@ -1,0 +1,62 @@
+{
+  "id": "designer-073",
+  "hero": "designer",
+  "world": 8,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#7a3e12",
+  "deck": "Bean Scene Café: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#7a3e12\">Bean Scene Café</div>",
+      "description": "Logo text in the corner: Bean Scene Café, in coffee brown",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #7a3e12;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every drink is made to order. Most are ready in 5 minutes.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick coffee brown bar on the left. Tip: Every drink is made to order. Most are ready in 5 minutes.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Barista pouring a leaf pattern into an oat latte</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:50%;background:#d23a3a;border:0\"></div><div style=\"flex:1;height:80%;background:#2e9b47;border:0\"></div><div style=\"flex:1;height:35%;background:#d23a3a;border:0\"></div></div><div style=\"font-size:13px;color:#1b2a44;margin-top:4px\"><span style=\"color:#2e9b47\">■</span> on target <span style=\"color:#d23a3a\">■</span> missed</div></div>",
+      "description": "Bar chart where red bars mean missed and green bars mean on target. The legend uses colored squares only",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "Red and green are the classic pair that many colorblind people can't tell apart. The color is the only clue.",
+      "fix": "Add labels on the bars, or patterns, or a ✓ and ✕ above each one."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Bean Scene Café · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Bean Scene Café, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#c3c8d0\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in pale gray on white, about 1.7 to 1: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "Pale gray looks elegant on your laptop and invisible from the back row. Text needs at least 4.5 to 1, or 3 to 1 when it's large.",
+      "fix": "Use dark gray or navy for every bullet."
+    }
+  ]
+}

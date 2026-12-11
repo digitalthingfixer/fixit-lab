@@ -1,0 +1,42 @@
+{
+  "id": "developer-042",
+  "hero": "developer",
+  "world": 5,
+  "number": 2,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<div class=\"btn\" onclick=\"buyTicket()\">Get tickets</div>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.1.1",
+      "why": "A div with a click handler can't get keyboard focus, and it doesn't say it's a button. Keyboard users can't reach it at all.",
+      "fix": "Use a real <button type=\"button\">Get tickets</button>."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    }
+  ]
+}

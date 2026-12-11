@@ -1,0 +1,50 @@
+{
+  "id": "developer-099",
+  "hero": "developer",
+  "world": 10,
+  "number": 9,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<label for=\"phone\">Phone</label>\n<input id=\"phone\" type=\"tel\">",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.5",
+      "why": "It's labeled, but there's no autocomplete, so the browser can't fill it in. People with memory or motor disabilities have to type it all, every time.",
+      "fix": "Add autocomplete=\"tel\"."
+    },
+    {
+      "code": "<h1>Open a savings account</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<select onchange=\"location = this.value\">",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.2",
+      "why": "Picking an option loads a new page right away. Keyboard users arrowing through the list get thrown to the first page they touch.",
+      "fix": "Add a Go button, and only navigate when it's pressed."
+    },
+    {
+      "code": "<button type=\"submit\">Open an account</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    }
+  ]
+}

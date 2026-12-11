@@ -1,0 +1,37 @@
+{
+  "id": "developer-017",
+  "hero": "developer",
+  "world": 2,
+  "number": 7,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "<tr><td><b>Plan</b></td><td><b>Price</b></td></tr>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.3.1",
+      "why": "The header row is just bold cells. Screen readers can't tell which header goes with each value.",
+      "fix": "Use <th scope=\"col\"> for header cells."
+    }
+  ]
+}

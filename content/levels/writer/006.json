@@ -1,0 +1,46 @@
+{
+  "id": "writer-006",
+  "hero": "writer",
+  "world": 1,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#7a3e12",
+  "deck": "Bean Scene Café: year in review",
+  "parts": [
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Drink sales by month: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "chart.png",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "A file name isn't a description. Someone who can't see the chart gets nothing from it.",
+      "fix": "Say the takeaway: “Bar chart of drink sales by month. The bars climb steadily and peak in the final month.”"
+    },
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Bean Scene Café · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "See the full menu",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    }
+  ]
+}

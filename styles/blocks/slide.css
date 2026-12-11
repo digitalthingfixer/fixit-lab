@@ -1,0 +1,49 @@
+/*
+ * Slides (block: .slide): a 16:9 slide with title, body, media and
+ * footer areas, and the speaker notes panel underneath.
+ * On narrow screens the areas stack and the slide grows to fit.
+ */
+.slide {
+  display: grid;
+  grid-template-areas:
+    "title title"
+    "body  media"
+    "footer footer";
+  grid-template-columns: 1fr 1fr;
+  align-content: start;
+  gap: 10px;
+  aspect-ratio: 16 / 9;
+  padding: 18px;
+  border-bottom: 2px solid #9aa5b8;
+  background: #fff;
+}
+.slide__title { grid-area: title; }
+.slide__body { grid-area: body; display: grid; align-content: start; gap: 8px; }
+.slide__media { grid-area: media; display: grid; align-content: start; gap: 8px; }
+.slide__footer {
+  grid-area: footer;
+  display: flex;
+  flex-wrap: wrap;
+  align-self: end;
+  justify-content: space-between;
+  gap: 8px;
+}
+.slide__footer > .hotspot { width: auto; }
+
+.slide__notes { display: grid; gap: 6px; padding: 10px 12px; background: #f6f7fb; }
+.slide__notes-title {
+  color: #4b5563;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.slide__notes-empty { color: #4b5563; font-size: 14px; }
+
+@media (max-width: 640px) {
+  .slide {
+    grid-template-areas: "title" "body" "media" "footer";
+    grid-template-columns: 1fr;
+    aspect-ratio: auto;
+  }
+}

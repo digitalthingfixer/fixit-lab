@@ -1,0 +1,42 @@
+{
+  "id": "developer-023",
+  "hero": "developer",
+  "world": 3,
+  "number": 3,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<input type=\"text\" id=\"badge\">\n<!-- that's the whole field. No label anywhere. -->",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "Nothing labels this field, so it has no name. Screen readers just say “edit text,” and nobody knows what to type.",
+      "fix": "Add <label for=\"badge\">Name on your badge</label> above it."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"PixelConf 2027\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    }
+  ]
+}

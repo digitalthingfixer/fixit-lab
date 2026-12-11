@@ -1,0 +1,62 @@
+{
+  "id": "designer-093",
+  "hero": "designer",
+  "world": 10,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Puppies at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Puppies at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:10px;color:#d1d5db\">Pawsome Rescue · 4 of 12 · Confidential</div>",
+      "description": "Footer in tiny, very pale gray text, about 1.5 to 1: Pawsome Rescue, 4 of 12, Confidential",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "If it's worth putting on the slide, it's worth being readable. This is about 1.5 to 1.",
+      "fix": "Darken the footer text to at least 4.5 to 1."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #1d4f7a;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick navy bar on the left. Tip: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:16px;color:#1b2a44\"><div style=\"border:2px dashed #9ca3af;padding:6px\"><span style=\"font-size:12px;color:#4b5563\">read 3rd</span><br>What changed</div><div style=\"border:2px dashed #9ca3af;padding:6px\"><span style=\"font-size:12px;color:#4b5563\">read 1st</span><br>What&#39;s next</div></div></div>",
+      "description": "Two text boxes. You see What changed first, but a screen reader reads What's next first, then the footer, then What changed",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.3.2",
+      "why": "Screen readers follow the order the boxes were added, not where they sit. The story comes out scrambled.",
+      "fix": "Fix the reading order in the Selection Pane, or use the slide's built-in placeholders."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#1d4f7a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#1d4f7a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#1d4f7a;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in navy with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text in the corner: Pawsome Rescue, in navy",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    }
+  ]
+}

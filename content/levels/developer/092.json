@@ -1,0 +1,50 @@
+{
+  "id": "developer-092",
+  "hero": "developer",
+  "world": 10,
+  "number": 2,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<h1>Order ahead for pickup</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<a href=\"/menu.pdf\">Click here</a>",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "“Click here” doesn't say where it goes, and nothing around it does either. Screen reader users who list the links get a pile of mystery.",
+      "fix": "Say the destination: <a href=\"/menu.pdf\">See the full menu (PDF)</a>."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "if (!valid) {\n  name.style.borderColor = \"red\";\n}\n// that's the only thing that happens on an error",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "3.3.1",
+      "why": "When the input is wrong, the only sign is a red border. No words say what's wrong, and lots of people can't see the red.",
+      "fix": "Show a text error next to the field and link it with aria-describedby."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    }
+  ]
+}

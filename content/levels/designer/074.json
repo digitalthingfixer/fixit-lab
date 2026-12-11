@@ -1,0 +1,62 @@
+{
+  "id": "designer-074",
+  "hero": "designer",
+  "world": 8,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#222;color:#fff;font-size:14px;padding:12px\">🍪 We use cookies. This bar is stuck here. <u>OK</u></div></div>",
+      "description": "Cookie banner stuck to the bottom of the screen. When you Tab down the page, it completely covers the link that has focus",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.11",
+      "why": "At AA, the thing with keyboard focus can't be completely hidden by stuff you added, like a sticky banner.",
+      "fix": "Let people close the banner, and leave room so focused items scroll clear of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Body text in dark navy: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Meet our adoptable dogs</div>",
+      "description": "Heading: Meet our adoptable dogs, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text: Pawsome Rescue, in navy on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#d4d7dc;color:#fff;font-weight:700;font-size:16px;padding:12px 22px;border-radius:10px\">Start an adoption</div>",
+      "description": "Main button: Start an adoption, white text on light gray (about 1.4 to 1). It works, it just looks disabled",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on light gray fails contrast, and it looks disabled, so people think they can't continue.",
+      "fix": "Use a strong, solid color for the main action."
+    }
+  ]
+}

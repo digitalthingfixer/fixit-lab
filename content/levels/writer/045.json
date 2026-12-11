@@ -1,0 +1,54 @@
+{
+  "id": "writer-045",
+  "hero": "writer",
+  "world": 5,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Biscuit, a scruffy tan terrier, sitting in the grass",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every dog is vaccinated and microchipped before going home.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Fill this in, and a volunteer will call you within 2 days.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Error message",
+      "note": "The form needs MM/DD/YYYY",
+      "kind": "error",
+      "text": "Invalid date.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.3",
+      "why": "It says something's wrong but not how to fix it. You know the format you want, so say it.",
+      "fix": "“Enter the date like 03/14/2027.”"
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Start an adoption",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    }
+  ]
+}

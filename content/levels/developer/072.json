@@ -1,0 +1,50 @@
+{
+  "id": "developer-072",
+  "hero": "developer",
+  "world": 8,
+  "number": 2,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "if (!valid) {\n  zip.style.borderColor = \"red\";\n}\n// that's the only thing that happens on an error",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "3.3.1",
+      "why": "When the input is wrong, the only sign is a red border. No words say what's wrong, and lots of people can't see the red.",
+      "fix": "Show a text error next to the field and link it with aria-describedby."
+    },
+    {
+      "code": "<video src=\"repotting-101.mp4\" autoplay loop></video>",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.4.2",
+      "why": "It plays sound on its own, forever, with no controls. That talks right over screen readers, and there's no way to stop it.",
+      "fix": "Remove autoplay and add controls, or start it muted."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<title>Easy houseplants · Fern & Fig</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "developer-003",
+  "hero": "developer",
+  "world": 1,
+  "number": 3,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<title>Open a savings account · Northwind Bank</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<input type=\"text\" id=\"ssn\">\n<!-- that's the whole field. No label anywhere. -->",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "Nothing labels this field, so it has no name. Screen readers just say “edit text,” and nobody knows what to type.",
+      "fix": "Add <label for=\"ssn\">Social Security number</label> above it."
+    }
+  ]
+}

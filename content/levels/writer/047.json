@@ -1,0 +1,53 @@
+{
+  "id": "writer-047",
+  "hero": "writer",
+  "world": 5,
+  "number": 7,
+  "frame": "browser",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "A speaker on stage in front of a giant pixel-art slide",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Session added to your schedule ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Get tickets",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name on your badge",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Bring your PO and W-9 to the AV desk for CEU credit.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.4",
+      "why": "Unexplained abbreviations lock out anyone who doesn't already know them. This one is Level AAA, but it's a cheap fix.",
+      "fix": "Spell each one out the first time, or swap it for plain words."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "writer-027",
+  "hero": "writer",
+  "world": 3,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Open a savings account",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Complete KYC via the CIP portal and confirm your APY before EOD.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.4",
+      "why": "Unexplained abbreviations lock out anyone who doesn't already know them. This one is Level AAA, but it's a cheap fix.",
+      "fix": "Spell each one out the first time, or swap it for plain words."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Transfer scheduled ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Compare our savings accounts",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    }
+  ]
+}

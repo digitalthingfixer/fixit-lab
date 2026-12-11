@@ -1,0 +1,45 @@
+{
+  "id": "designer-017",
+  "hero": "designer",
+  "world": 2,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:60px;border-radius:8px;background:linear-gradient(90deg,#e9e1ff,#ffe6d8)\"></div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">● ○ ○ ○</div></div>",
+      "description": "Carousel that slides to the next promo every 3 seconds, forever, with no pause button",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.2",
+      "why": "Moving content that starts on its own and lasts more than 5 seconds needs a way to pause it. Otherwise it pulls attention and moves before people finish reading.",
+      "fix": "Add a pause button, or don't auto-advance."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Body text in dark navy: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Read the adoption checklist</span></div>",
+      "description": "Sentence with an underlined blue link: Read the adoption checklist",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text: Pawsome Rescue, in navy on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    }
+  ]
+}

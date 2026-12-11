@@ -1,0 +1,52 @@
+{
+  "id": "designer-029",
+  "hero": "designer",
+  "world": 3,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:#1f2937;display:grid;place-items:center;color:#fff;font-size:22px\">▶</div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Interview clip · 2:10 · no CC button</div></div>",
+      "description": "Embedded interview video, 2 minutes 10 seconds, with people talking and no captions",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "If you can't hear it, you miss all of it. Captions help Deaf and hard of hearing folks, and everyone in a noisy room.",
+      "fix": "Add captions before you present or share the deck."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Low light picks at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Low light picks at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">A big monstera in a white pot next to a sunny window</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text in the corner: Fern & Fig, in forest green",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    }
+  ]
+}

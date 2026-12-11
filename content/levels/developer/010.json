@@ -1,0 +1,37 @@
+{
+  "id": "developer-010",
+  "hero": "developer",
+  "world": 1,
+  "number": 10,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<button aria-hidden=\"true\" onclick=\"closeModal()\">Close</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "aria-hidden hides it from screen readers, but it can still get focus. Keyboard users land on a button that says nothing.",
+      "fix": "Remove aria-hidden=\"true\"."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    }
+  ]
+}

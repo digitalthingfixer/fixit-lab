@@ -1,0 +1,53 @@
+{
+  "id": "writer-040",
+  "hero": "writer",
+  "world": 4,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Captions for a 2-minute talking video",
+      "kind": "captions",
+      "text": "[upbeat music] … [applause]",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "Someone talks for two minutes, and the captions only list sounds. Captions have to include the words people say.",
+      "fix": "Caption every spoken word, plus the sounds that matter."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Barista pouring a leaf pattern into an oat latte",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Order ahead · Bean Scene Café",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your order ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name for the cup",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    }
+  ]
+}

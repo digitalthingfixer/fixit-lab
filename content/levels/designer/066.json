@@ -1,0 +1,62 @@
+{
+  "id": "designer-066",
+  "hero": "designer",
+  "world": 7,
+  "number": 6,
+  "frame": "slide",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#5b21b6",
+  "deck": "PixelConf 2027: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:10px;color:#d1d5db\">PixelConf 2027 · 4 of 12 · Confidential</div>",
+      "description": "Footer in tiny, very pale gray text, about 1.5 to 1: PixelConf 2027, 4 of 12, Confidential",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "If it's worth putting on the slide, it's worth being readable. This is about 1.5 to 1.",
+      "fix": "Darken the footer text to at least 4.5 to 1."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Speakers at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Speakers at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#5b21b6\">PixelConf 2027</div>",
+      "description": "Logo text in the corner: PixelConf 2027, in deep purple",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:#1f2937;display:grid;place-items:center;color:#fff;font-size:22px\">▶</div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Interview clip · 2:10 · no CC button</div></div>",
+      "description": "Embedded interview video, 2 minutes 10 seconds, with people talking and no captions",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "If you can't hear it, you miss all of it. Captions help Deaf and hard of hearing folks, and everyone in a noisy room.",
+      "fix": "Add captions before you present or share the deck."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #5b21b6;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every talk has live captions and a sign language interpreter.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick deep purple bar on the left. Tip: Every talk has live captions and a sign language interpreter.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "writer-077",
+  "hero": "writer",
+  "world": 8,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "ZIP code",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Add to cart",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Search button on this page",
+      "note": "It says “Search” on every other page",
+      "kind": "button",
+      "text": "Find stuff",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.4",
+      "why": "Same job, different name. People who learned “Search” now wonder if this does something else.",
+      "fix": "Call it “Search” everywhere."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Easy houseplants · Fern & Fig",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read our plant care guide",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Required fields are shown in red.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If red is the only signal, people who can't see red, and screen reader users, can't tell which fields are required.",
+      "fix": "Add “(required)” to each required field's label."
+    }
+  ]
+}

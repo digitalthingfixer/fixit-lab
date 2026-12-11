@@ -1,0 +1,50 @@
+{
+  "id": "developer-066",
+  "hero": "developer",
+  "world": 7,
+  "number": 6,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "<div class=\"btn\" onclick=\"buyTicket()\">Get tickets</div>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.1.1",
+      "why": "A div with a click handler can't get keyboard focus, and it doesn't say it's a button. Keyboard users can't reach it at all.",
+      "fix": "Use a real <button type=\"button\">Get tickets</button>."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<button class=\"icon-close\">\n  <svg viewBox=\"0 0 16 16\">…</svg>\n</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "It's an icon with no words and no aria-label. Screen readers announce “button” and nothing else.",
+      "fix": "Add aria-label=\"Close\", or visible text."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "designer-085",
+  "hero": "designer",
+  "world": 9,
+  "number": 5,
+  "frame": "phone",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:1px solid #ececec;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field whose only edge is a very light gray line on white, about 1.2 to 1",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.11",
+      "why": "The border is the only way to see where the field is, and it's nearly invisible. Parts people need to find need 3 to 1 against what's next to them.",
+      "fix": "Darken the border, or give the field a tinted fill."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every talk has live captions and a sign language interpreter.</div>",
+      "description": "Body text in dark navy: Every talk has live captions and a sign language interpreter.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:80px;border-radius:8px;background:linear-gradient(135deg,#e9f2fb,#cfe3f5);padding:22px 14px;color:#fff;font-weight:700;font-size:18px\">Early bird ends Friday</div></div>",
+      "description": "Photo of a pale sky with white text on top: Early bird ends Friday. About 1.4 to 1 contrast",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky almost disappears. Large text needs at least 3 to 1, and this is way under.",
+      "fix": "Put the words on a solid dark band, or move them off the photo."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#5b21b6;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Get tickets</div>",
+      "description": "Main button: Get tickets, white text on deep purple",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "developer-051",
+  "hero": "developer",
+  "world": 6,
+  "number": 1,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "<a href=\"/savings.pdf\">Click here</a>",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "“Click here” doesn't say where it goes, and nothing around it does either. Screen reader users who list the links get a pile of mystery.",
+      "fix": "Say the destination: <a href=\"/savings.pdf\">Compare our savings accounts (PDF)</a>."
+    },
+    {
+      "code": "a:focus, button:focus {\n  outline: none;\n}",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.7",
+      "why": "This deletes the focus ring and puts nothing back. Keyboard users can't see where they are on the page.",
+      "fix": "Delete it, or replace it with a strong :focus-visible style."
+    }
+  ]
+}

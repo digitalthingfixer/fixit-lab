@@ -1,0 +1,46 @@
+{
+  "id": "writer-016",
+  "hero": "writer",
+  "world": 2,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#7a3e12",
+  "deck": "Bean Scene Café: year in review",
+  "parts": [
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Bean Scene Café · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of drink sales by month. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Drink sales by month: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "As you can see in the green boxes on the right, we hit every target.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.3.3",
+      "why": "“Green boxes on the right” only works if you can see color and layout. Screen readers don't read “on the right,” and green is invisible to some people.",
+      "fix": "Name the thing: “We hit every target: sales, sign-ups, and retention.”"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "designer-087",
+  "hero": "designer",
+  "world": 9,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every drink is made to order. Most are ready in 5 minutes.</div>",
+      "description": "Body text in dark navy: Every drink is made to order. Most are ready in 5 minutes.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1b2a44\">See the full menu</span> anytime.</div>",
+      "description": "Sentence where “See the full menu” is a link, but it looks exactly like the text around it: same dark color, no underline",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If a link looks like plain text, nobody knows it's there. Links in text need an underline, or a color that stands out by 3 to 1 plus another cue on hover and focus.",
+      "fix": "Underline links in body text."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#7a3e12\">Bean Scene Café</div>",
+      "description": "Logo text: Bean Scene Café, in coffee brown on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;padding:10px;color:#9ca3af;font-size:15px\">Name for the cup</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;padding:10px;color:#9ca3af;font-size:15px;margin-top:6px\">Email</div></div>",
+      "description": "Two fields with gray placeholder text inside, Name for the cup and Email, and no labels above them",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "Placeholder text vanishes the moment someone types, so they forget what the field was for. Easy to lose track, especially with ADHD or memory issues.",
+      "fix": "Put a real label above every field, and keep it there."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Order ahead for pickup</div>",
+      "description": "Heading: Order ahead for pickup, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Barista pouring a leaf pattern into an oat latte</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    }
+  ]
+}

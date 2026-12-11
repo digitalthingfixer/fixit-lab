@@ -1,0 +1,64 @@
+{
+  "id": "writer-092",
+  "hero": "writer",
+  "world": 10,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "Add a phone number, like 512-555-0134, so we can text you.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Order ahead · Bean Scene Café",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Order status: 🟢",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "A green circle is the whole message. Screen readers say “green circle,” and lots of people can't tell green from red.",
+      "fix": "Say it in words: “Order status: Ready for pickup.”"
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Barista pouring a leaf pattern into an oat latte",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Field label",
+      "note": "The field only accepts MM/DD/YYYY, and nothing says so",
+      "kind": "field-label",
+      "text": "Birthday",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "People have to guess the format, then get rejected. If the field needs a format, the instructions have to say it up front.",
+      "fix": "“Birthday (MM/DD/YYYY).”"
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every drink is made to order. Most are ready in 5 minutes.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    }
+  ]
+}

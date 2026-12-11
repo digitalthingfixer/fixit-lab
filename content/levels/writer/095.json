@@ -1,0 +1,65 @@
+{
+  "id": "writer-095",
+  "hero": "writer",
+  "world": 10,
+  "number": 5,
+  "frame": "phone",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Tickets · PixelConf 2027",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Error message",
+      "note": "The form has 6 fields, and nothing else marks the wrong one",
+      "kind": "error",
+      "text": "There were errors. Please check the form.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.1",
+      "why": "Which field? What error? People have to hunt through the whole form.",
+      "fix": "Name each field and the problem: “Email: add an @.”"
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Get tickets",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Alt text for a banner that reads “Early bird ends Friday”",
+      "kind": "alt-text",
+      "text": "banner",
+      "image": "banner",
+      "imageText": "Early bird ends Friday",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The banner's whole point is the words on it, and the alt text skips them.",
+      "fix": "Use the banner's words: “Early bird ends Friday”."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name on your badge",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Get your ticket",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    }
+  ]
+}

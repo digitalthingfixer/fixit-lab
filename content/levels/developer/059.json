@@ -1,0 +1,50 @@
+{
+  "id": "developer-059",
+  "hero": "developer",
+  "world": 6,
+  "number": 9,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<select onchange=\"location = this.value\">",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.2",
+      "why": "Picking an option loads a new page right away. Keyboard users arrowing through the list get thrown to the first page they touch.",
+      "fix": "Add a Go button, and only navigate when it's pressed."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<h1>Order ahead for pickup</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<a href=\"/menu\">See the full menu</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    },
+    {
+      "code": "if (!valid) {\n  name.style.borderColor = \"red\";\n}\n// that's the only thing that happens on an error",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "3.3.1",
+      "why": "When the input is wrong, the only sign is a red border. No words say what's wrong, and lots of people can't see the red.",
+      "fix": "Show a text error next to the field and link it with aria-describedby."
+    }
+  ]
+}

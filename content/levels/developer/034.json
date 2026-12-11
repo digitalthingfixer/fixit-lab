@@ -1,0 +1,42 @@
+{
+  "id": "developer-034",
+  "hero": "developer",
+  "world": 4,
+  "number": 4,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<button type=\"submit\">Add to cart</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<a href=\"/care\">Read our plant care guide</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<meta name=\"viewport\"\n  content=\"width=device-width, maximum-scale=1, user-scalable=no\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.4",
+      "why": "This blocks pinch zoom on phones. People who need bigger text are stuck at the size you picked.",
+      "fix": "Use content=\"width=device-width, initial-scale=1\" and nothing else."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    }
+  ]
+}

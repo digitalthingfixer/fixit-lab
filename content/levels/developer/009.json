@@ -1,0 +1,37 @@
+{
+  "id": "developer-009",
+  "hero": "developer",
+  "world": 1,
+  "number": 9,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"PixelConf 2027\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<a href=\"/cart\" tabindex=\"3\">Cart</a>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.3",
+      "why": "A positive tabindex yanks this link out of order, so focus jumps around the page and loses people.",
+      "fix": "Remove tabindex=\"3\" and let the page order decide."
+    }
+  ]
+}

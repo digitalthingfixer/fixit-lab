@@ -1,0 +1,46 @@
+{
+  "id": "writer-010",
+  "hero": "writer",
+  "world": 1,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read our plant care guide",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Add to cart",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Field label",
+      "note": "For a phone number",
+      "kind": "field-label",
+      "text": "Info",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Info” could mean anything. Labels need to say what goes in the field.",
+      "fix": "“Phone number.”"
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your cart ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    }
+  ]
+}

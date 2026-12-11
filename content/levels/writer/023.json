@@ -1,0 +1,53 @@
+{
+  "id": "writer-023",
+  "hero": "writer",
+  "world": 3,
+  "number": 3,
+  "frame": "slide",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#5b21b6",
+  "deck": "PixelConf 2027: year in review",
+  "parts": [
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "See the full schedule",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "None. Two people talk through the whole video, and there are no captions.",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "Without captions, people who are Deaf or hard of hearing miss every word. So does anyone in a loud room.",
+      "fix": "Add accurate captions. Auto-captions are a start, but check them."
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "(Marked as decorative, so screen readers skip it)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decorative art should be marked decorative. Nailed it."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Attendance by year: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    }
+  ]
+}

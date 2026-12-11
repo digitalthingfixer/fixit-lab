@@ -1,0 +1,65 @@
+{
+  "id": "writer-055",
+  "hero": "writer",
+  "world": 6,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "The adopter hereby acknowledges and agrees that the Rescue makes no representations or warranties, express or implied, regarding the temperament, health, or future behaviour of any animal placed.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.5",
+      "why": "This needs way more than a lower secondary reading level. This rule is Level AAA, but a plain-language version helps everyone.",
+      "fix": "Add a plain summary above it, in short sentences."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Biscuit, a scruffy tan terrier, sitting in the grass",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Error message",
+      "note": "The form has 6 fields, and nothing else marks the wrong one",
+      "kind": "error",
+      "text": "There were errors. Please check the form.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.1",
+      "why": "Which field? What error? People have to hunt through the whole form.",
+      "fix": "Name each field and the problem: “Email: add an @.”"
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read the adoption checklist",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Start an adoption",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    }
+  ]
+}

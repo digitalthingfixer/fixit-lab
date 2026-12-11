@@ -1,0 +1,50 @@
+{
+  "id": "developer-061",
+  "hero": "developer",
+  "world": 7,
+  "number": 1,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<tr><td><b>Plan</b></td><td><b>Price</b></td></tr>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.3.1",
+      "why": "The header row is just bold cells. Screen readers can't tell which header goes with each value.",
+      "fix": "Use <th scope=\"col\"> for header cells."
+    },
+    {
+      "code": "<img src=\"keynote.jpg\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "There's no alt attribute at all, so lots of screen readers read the file name out loud instead. Any image that means something needs a text alternative.",
+      "fix": "Add alt text that says what matters: alt=\"A speaker on stage in front of a giant pixel-art slide\"."
+    },
+    {
+      "code": "<a href=\"/schedule\">See the full schedule</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    }
+  ]
+}

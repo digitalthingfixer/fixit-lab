@@ -1,0 +1,37 @@
+{
+  "id": "developer-002",
+  "hero": "developer",
+  "world": 1,
+  "number": 2,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<div class=\"btn\" onclick=\"startAdoption()\">Start an adoption</div>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.1.1",
+      "why": "A div with a click handler can't get keyboard focus, and it doesn't say it's a button. Keyboard users can't reach it at all.",
+      "fix": "Use a real <button type=\"button\">Start an adoption</button>."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<h1>Meet our adoptable dogs</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    }
+  ]
+}

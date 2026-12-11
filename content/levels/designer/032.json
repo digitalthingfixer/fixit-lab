@@ -1,0 +1,52 @@
+{
+  "id": "designer-032",
+  "hero": "designer",
+  "world": 4,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px\"><span style=\"background:#ffe2b8;color:#7a4a00;font-weight:700;padding:6px 12px;border-radius:99px\">💬 Help</span></div>",
+      "description": "Help chip in the top left corner. On every other page, help sits in the footer",
+      "slot": "header",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.6",
+      "why": "Help moved. If help shows up on many pages, it has to stay in the same relative order, so people can find it right when they're stuck.",
+      "fix": "Keep help in the same spot on every page."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#0d3a6e\">Northwind Bank</div>",
+      "description": "Logo text: Northwind Bank, in dark blue on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Your money is insured up to $250,000.</div>",
+      "description": "Body text in dark navy: Your money is insured up to $250,000.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    }
+  ]
+}

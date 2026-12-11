@@ -1,0 +1,62 @@
+{
+  "id": "designer-092",
+  "hero": "designer",
+  "world": 10,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Order ahead for pickup</div>",
+      "description": "Heading: Order ahead for pickup, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every drink is made to order. Most are ready in 5 minutes.</div>",
+      "description": "Body text in dark navy: Every drink is made to order. Most are ready in 5 minutes.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\"><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px;margin-bottom:4px\">⋮⋮ 1. Morning</div><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px\">⋮⋮ 2. Afternoon</div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">Drag to reorder</div></div>",
+      "description": "List you can only reorder by dragging the dotted handles. No buttons to move items",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.7",
+      "why": "Dragging is hard with a tremor, a head pointer, or one finger. If dragging does something, there has to be a single tap or click way too.",
+      "fix": "Add Move up and Move down buttons."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#7a3e12;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Order now</div>",
+      "description": "Main button: Order now, white text on coffee brown",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px\"><span style=\"background:#ffe2b8;color:#7a4a00;font-weight:700;padding:6px 12px;border-radius:99px\">💬 Help</span></div>",
+      "description": "Help chip in the top left corner. On every other page, help sits in the footer",
+      "slot": "header",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.6",
+      "why": "Help moved. If help shows up on many pages, it has to stay in the same relative order, so people can find it right when they're stuck.",
+      "fix": "Keep help in the same spot on every page."
+    }
+  ]
+}

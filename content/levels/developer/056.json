@@ -1,0 +1,50 @@
+{
+  "id": "developer-056",
+  "hero": "developer",
+  "world": 6,
+  "number": 6,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<button aria-label=\"Submit form\">Open an account</button>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.3",
+      "why": "Voice control users say “Open an account” because that's what they see, but the button's real name is “Submit form,” so nothing happens.",
+      "fix": "Remove the aria-label, or make it start with the visible words."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<a href=\"/cart\" tabindex=\"3\">Cart</a>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.3",
+      "why": "A positive tabindex yanks this link out of order, so focus jumps around the page and loses people.",
+      "fix": "Remove tabindex=\"3\" and let the page order decide."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    }
+  ]
+}

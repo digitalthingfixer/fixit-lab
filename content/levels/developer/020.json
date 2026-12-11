@@ -1,0 +1,37 @@
+{
+  "id": "developer-020",
+  "hero": "developer",
+  "world": 2,
+  "number": 10,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "setTimeout(endSession, 120000);\n// 2 minutes, then everything is cleared. No warning.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.1",
+      "why": "Two minutes, no warning, no way to ask for more time. Slow readers and screen reader users lose everything.",
+      "fix": "Warn before time runs out and let people extend it, or remove the limit."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    }
+  ]
+}

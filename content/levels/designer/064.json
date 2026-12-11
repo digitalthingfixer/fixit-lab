@@ -1,0 +1,62 @@
+{
+  "id": "designer-064",
+  "hero": "designer",
+  "world": 7,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Read the adoption checklist</span></div>",
+      "description": "Sentence with an underlined blue link: Read the adoption checklist",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:80px;border-radius:8px;background:linear-gradient(135deg,#e9f2fb,#cfe3f5);padding:22px 14px;color:#fff;font-weight:700;font-size:18px\">Adoption fees waived this weekend</div></div>",
+      "description": "Photo of a pale sky with white text on top: Adoption fees waived this weekend. About 1.4 to 1 contrast",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky almost disappears. Large text needs at least 3 to 1, and this is way under.",
+      "fix": "Put the words on a solid dark band, or move them off the photo."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Tap the <b>round icon</b> to save your progress.</div>",
+      "description": "Instructions: Tap the round icon to save your progress",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.3",
+      "why": "It only works if you can see shapes. Screen reader users don't hear “round,” and the icon might not even be round on every screen.",
+      "fix": "Name the control: “Select Save to save your progress.”"
+    }
+  ]
+}

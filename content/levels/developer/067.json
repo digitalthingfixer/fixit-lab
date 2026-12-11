@@ -1,0 +1,50 @@
+{
+  "id": "developer-067",
+  "hero": "developer",
+  "world": 7,
+  "number": 7,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Fern & Fig\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<p class=\"big-bold\">Low light picks</p>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.3.1",
+      "why": "It looks like a heading, but in the code it's a paragraph. Screen reader users who jump by headings skip right past it.",
+      "fix": "Use a real heading: <h2>Low light picks</h2>."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<button type=\"submit\">Add to cart</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<input type=\"text\" id=\"zip\">\n<!-- that's the whole field. No label anywhere. -->",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "Nothing labels this field, so it has no name. Screen readers just say “edit text,” and nobody knows what to type.",
+      "fix": "Add <label for=\"zip\">ZIP code</label> above it."
+    }
+  ]
+}

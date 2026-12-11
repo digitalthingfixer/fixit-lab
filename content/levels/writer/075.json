@@ -1,0 +1,65 @@
+{
+  "id": "writer-075",
+  "hero": "writer",
+  "world": 8,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Field label",
+      "note": "The field only accepts MM/DD/YYYY, and nothing says so",
+      "kind": "field-label",
+      "text": "Birthday",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "People have to guess the format, then get rejected. If the field needs a format, the instructions have to say it up front.",
+      "fix": "“Birthday (MM/DD/YYYY).”"
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Your money is insured up to $250,000.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Compare our savings accounts",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Error message",
+      "note": "The form has 6 fields, and nothing else marks the wrong one",
+      "kind": "error",
+      "text": "There were errors. Please check the form.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.1",
+      "why": "Which field? What error? People have to hunt through the whole form.",
+      "fix": "Name each field and the problem: “Email: add an @.”"
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "It takes about 10 minutes. Have your ID nearby.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Two people smiling at a laptop at their kitchen table",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    }
+  ]
+}

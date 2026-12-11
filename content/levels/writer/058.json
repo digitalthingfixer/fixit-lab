@@ -1,0 +1,65 @@
+{
+  "id": "writer-058",
+  "hero": "writer",
+  "world": 6,
+  "number": 8,
+  "frame": "phone",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read our plant care guide",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Field label",
+      "note": "The field only accepts MM/DD/YYYY, and nothing says so",
+      "kind": "field-label",
+      "text": "Birthday",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "People have to guess the format, then get rejected. If the field needs a format, the instructions have to say it up front.",
+      "fix": "“Birthday (MM/DD/YYYY).”"
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your cart ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "We only ship to ZIP codes with 5 digits, like 30301.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "A big monstera in a white pot next to a sunny window",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Body text",
+      "note": "The page has an audio-only podcast and no transcript",
+      "kind": "body",
+      "text": "Listen to episode 12 above!",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.1",
+      "why": "Audio with no transcript locks out people who are Deaf or hard of hearing, and anyone who can't play sound right now.",
+      "fix": "Post a transcript right under the player."
+    }
+  ]
+}

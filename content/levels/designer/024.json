@@ -1,0 +1,52 @@
+{
+  "id": "designer-024",
+  "hero": "designer",
+  "world": 3,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:80px;border-radius:8px;background:linear-gradient(135deg,#e9f2fb,#cfe3f5);padding:22px 14px;color:#fff;font-weight:700;font-size:18px\">20% off all ferns</div></div>",
+      "description": "Photo of a pale sky with white text on top: 20% off all ferns. About 1.4 to 1 contrast",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky almost disappears. Large text needs at least 3 to 1, and this is way under.",
+      "fix": "Put the words on a solid dark band, or move them off the photo."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Plants that are hard to kill</div>",
+      "description": "Heading: Plants that are hard to kill, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text: Fern & Fig, in forest green on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every plant ships in a reusable pot with care tips.</div>",
+      "description": "Body text in dark navy: Every plant ships in a reusable pot with care tips.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Read our plant care guide</span></div>",
+      "description": "Sentence with an underlined blue link: Read our plant care guide",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    }
+  ]
+}

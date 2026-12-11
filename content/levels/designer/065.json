@@ -1,0 +1,62 @@
+{
+  "id": "designer-065",
+  "hero": "designer",
+  "world": 7,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:1px solid #ececec;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field whose only edge is a very light gray line on white, about 1.2 to 1",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.11",
+      "why": "The border is the only way to see where the field is, and it's nearly invisible. Parts people need to find need 3 to 1 against what's next to them.",
+      "fix": "Darken the border, or give the field a tinted fill."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Compare our savings accounts</span></div>",
+      "description": "Sentence with an underlined blue link: Compare our savings accounts",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#0d3a6e;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Open an account</div>",
+      "description": "Main button: Open an account, white text on dark blue",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#0d3a6e\">Northwind Bank</div>",
+      "description": "Logo text: Northwind Bank, in dark blue on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#b4bac2\">Your money is insured up to $250,000.</div>",
+      "description": "Body text in very pale gray on white (about 1.9 to 1): Your money is insured up to $250,000.",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "Pale gray on white is too faint for people with low vision, or anyone on a sunny phone. Regular text needs 4.5 to 1.",
+      "fix": "Use dark gray or navy for body text."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    }
+  ]
+}

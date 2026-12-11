@@ -1,0 +1,50 @@
+{
+  "id": "developer-054",
+  "hero": "developer",
+  "world": 6,
+  "number": 4,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<meta name=\"viewport\"\n  content=\"width=device-width, maximum-scale=1, user-scalable=no\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.4",
+      "why": "This blocks pinch zoom on phones. People who need bigger text are stuck at the size you picked.",
+      "fix": "Use content=\"width=device-width, initial-scale=1\" and nothing else."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<button type=\"submit\">Order now</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<p class=\"big-bold\">Seasonal drinks</p>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.3.1",
+      "why": "It looks like a heading, but in the code it's a paragraph. Screen reader users who jump by headings skip right past it.",
+      "fix": "Use a real heading: <h2>Seasonal drinks</h2>."
+    }
+  ]
+}

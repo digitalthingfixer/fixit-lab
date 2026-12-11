@@ -1,0 +1,50 @@
+{
+  "id": "developer-100",
+  "hero": "developer",
+  "world": 10,
+  "number": 10,
+  "frame": "editor",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "code": "<select onchange=\"location = this.value\">",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.2",
+      "why": "Picking an option loads a new page right away. Keyboard users arrowing through the list get thrown to the first page they touch.",
+      "fix": "Add a Go button, and only navigate when it's pressed."
+    },
+    {
+      "code": "<h1>Get your ticket</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"PixelConf 2027\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "setTimeout(endSession, 120000);\n// 2 minutes, then everything is cleared. No warning.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.1",
+      "why": "Two minutes, no warning, no way to ask for more time. Slow readers and screen reader users lose everything.",
+      "fix": "Warn before time runs out and let people extend it, or remove the limit."
+    }
+  ]
+}

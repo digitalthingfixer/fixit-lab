@@ -1,0 +1,62 @@
+{
+  "id": "designer-083",
+  "hero": "designer",
+  "world": 9,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Pawsome Rescue · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Pawsome Rescue, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:repeating-linear-gradient(90deg,#fde047 0 30px,#111827 30px 60px)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Celebration GIF</div></div>",
+      "description": "Animated GIF of a strobing black and yellow celebration that flashes about 6 times a second",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "2.3.1",
+      "why": "Bright flashing more than 3 times a second can trigger seizures. This is the one rule where a mistake can actually hurt someone.",
+      "fix": "Swap it for a still image, or an animation that doesn't flash. Celebrate with confetti instead. I'm biased."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #1d4f7a;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick navy bar on the left. Tip: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#f3f4f6;border:1px dashed #9ca3af;padding:8px;font-family:Georgia,serif;font-size:15px;color:#374151;filter:blur(.3px)\">What changed · Why it worked · What&#39;s next <span style=\"font-size:11px;color:#6b7280\">(screenshot)</span></div></div>",
+      "description": "The bullet points are a screenshot of text pasted in as a picture, not real text",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.5",
+      "why": "A picture of words can't be resized, re-colored, or read by every screen reader. It also gets blurry when someone zooms.",
+      "fix": "Type the bullets as real text on the slide."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text in the corner: Pawsome Rescue, in navy",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Puppies at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Puppies at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    }
+  ]
+}

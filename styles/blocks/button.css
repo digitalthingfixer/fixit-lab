@@ -1,0 +1,65 @@
+/*
+ * Buttons (block: .button)
+ *   .button               green main action
+ *   .button--secondary    white outline button
+ *   .button--small        compact size (still at least 44px tall)
+ *   .button--danger       red outline, for "Start over"
+ *   .button--icon         square, icon only (the sun/moon toggle)
+ * And .button-row: a wrapping row of buttons.
+ */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 10px 20px;
+  border: 2px solid var(--accentEdge);
+  border-radius: 14px;
+  background: var(--accent);
+  box-shadow: 0 3px 0 var(--accentShadow);
+  color: var(--accentInk);
+  font: 700 18px/1.2 var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { background: var(--accentHover); }
+.button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--accentShadow); }
+.button[disabled] { opacity: 0.6; cursor: not-allowed; }
+
+.button--secondary {
+  border-color: var(--btnline);
+  background: var(--panel);
+  box-shadow: 0 3px 0 var(--line);
+  color: var(--ink);
+}
+.button--secondary:hover { background: var(--soft); }
+
+.button--small {
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 16px;
+}
+
+.button--danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+.button--danger:hover { background: var(--dangerFill); }
+
+.button--icon {
+  min-width: 44px;
+  padding: 6px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+.button-row--tight {
+  gap: 8px;
+  margin-top: 0;
+}

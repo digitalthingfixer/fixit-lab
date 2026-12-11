@@ -1,0 +1,52 @@
+{
+  "id": "designer-049",
+  "hero": "designer",
+  "world": 5,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#7a3e12",
+  "deck": "Bean Scene Café: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Seasonal drinks at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Seasonal drinks at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#7a3e12;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#7a3e12;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#7a3e12;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in coffee brown with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#7a3e12\">Bean Scene Café</div>",
+      "description": "Logo text in the corner: Bean Scene Café, in coffee brown",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:repeating-linear-gradient(90deg,#fde047 0 30px,#111827 30px 60px)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Celebration GIF</div></div>",
+      "description": "Animated GIF of a strobing black and yellow celebration that flashes about 6 times a second",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "2.3.1",
+      "why": "Bright flashing more than 3 times a second can trigger seizures. This is the one rule where a mistake can actually hurt someone.",
+      "fix": "Swap it for a still image, or an animation that doesn't flash. Celebrate with confetti instead. I'm biased."
+    }
+  ]
+}

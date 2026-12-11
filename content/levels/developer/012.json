@@ -1,0 +1,37 @@
+{
+  "id": "developer-012",
+  "hero": "developer",
+  "world": 2,
+  "number": 2,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Pawsome Rescue\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<h1>Meet our adoptable dogs</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "if (!valid) {\n  household.style.borderColor = \"red\";\n}\n// that's the only thing that happens on an error",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "3.3.1",
+      "why": "When the input is wrong, the only sign is a red border. No words say what's wrong, and lots of people can't see the red.",
+      "fix": "Show a text error next to the field and link it with aria-describedby."
+    },
+    {
+      "code": "<a href=\"/adopt\">Read the adoption checklist</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    }
+  ]
+}

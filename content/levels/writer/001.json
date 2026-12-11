@@ -1,0 +1,46 @@
+{
+  "id": "writer-001",
+  "hero": "writer",
+  "world": 1,
+  "number": 1,
+  "frame": "browser",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your order ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every drink is made to order. Most are ready in 5 minutes.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "Add a phone number, like 512-555-0134, so we can text you.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    },
+    {
+      "label": "Link",
+      "note": "On its own line, nothing around it",
+      "kind": "link",
+      "text": "Click here",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "“Click here” on its own says nothing about where it goes. Screen reader users often pull up a list of just the links.",
+      "fix": "Say the destination: “See the full menu”."
+    }
+  ]
+}

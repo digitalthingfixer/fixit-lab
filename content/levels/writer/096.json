@@ -1,0 +1,64 @@
+{
+  "id": "writer-096",
+  "hero": "writer",
+  "world": 10,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Slide 4",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Slide 4” tells you nothing. Screen reader users navigate decks by slide titles, and a list of “Slide 1, Slide 2, Slide 3” is a maze.",
+      "fix": "Give it a real title, like “Plant orders by season: our best year yet.”"
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "(Marked as decorative, so screen readers skip it)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decorative art should be marked decorative. Nailed it."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "Captions are on, and they match every word spoken.",
+      "isProblem": false,
+      "whyItsFine": "Accurate captions. People who are Deaf or hard of hearing get the whole story."
+    },
+    {
+      "label": "Speaker notes",
+      "note": "Read aloud by the presenter",
+      "kind": "speaker-notes",
+      "text": "Everything in red is overdue. Moving on!",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If the presenter only says “in red,” people who can't see the slide, or can't tell red apart, don't know what's overdue.",
+      "fix": "Say it in words: “Two items are overdue: the menu refresh and the new signage.”"
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Read our plant care guide",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    },
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Fern & Fig · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    }
+  ]
+}

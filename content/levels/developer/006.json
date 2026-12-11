@@ -1,0 +1,37 @@
+{
+  "id": "developer-006",
+  "hero": "developer",
+  "world": 1,
+  "number": 6,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<title>Order ahead · Bean Scene Café</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<button class=\"icon-close\">\n  <svg viewBox=\"0 0 16 16\">…</svg>\n</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "It's an icon with no words and no aria-label. Screen readers announce “button” and nothing else.",
+      "fix": "Add aria-label=\"Close\", or visible text."
+    },
+    {
+      "code": "<h1>Order ahead for pickup</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    }
+  ]
+}

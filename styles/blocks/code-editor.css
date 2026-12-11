@@ -1,0 +1,37 @@
+/*
+ * Code file for Developer levels (block: .code-editor).
+ * Line numbers sit in a gutter; each snippet is a .hotspot--code.
+ */
+.code-editor {
+  padding: 6px 0;
+  background: #fbfcfe;
+  font: 14px/1.55 ui-monospace, Menlo, Consolas, monospace;
+}
+.code-editor__gap { display: flex; padding: 0 10px; color: #4b5563; }
+.code-editor__line-numbers {
+  display: inline-block;
+  flex: none;
+  width: 2.6em;
+  padding-right: 12px;
+  color: #4b5563;
+  text-align: right;
+  white-space: pre;
+  user-select: none;
+}
+.code-editor__code {
+  flex: 1;
+  color: #1b2a44;
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.hotspot--code {
+  display: flex;
+  flex-wrap: wrap;
+  width: calc(100% - 12px);
+  margin: 2px 6px;
+  padding: 4px;
+  border-radius: 6px;
+}
+.hotspot--code .hotspot__status { flex-basis: auto; margin-left: 3.2em; }

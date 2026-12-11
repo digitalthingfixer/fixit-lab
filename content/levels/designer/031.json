@@ -1,0 +1,52 @@
+{
+  "id": "designer-031",
+  "hero": "designer",
+  "world": 4,
+  "number": 1,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Body text in dark navy: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\"><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px;margin-bottom:4px\">⋮⋮ 1. Morning</div><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px\">⋮⋮ 2. Afternoon</div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">Drag to reorder</div></div>",
+      "description": "List you can only reorder by dragging the dotted handles. No buttons to move items",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.7",
+      "why": "Dragging is hard with a tremor, a head pointer, or one finger. If dragging does something, there has to be a single tap or click way too.",
+      "fix": "Add Move up and Move down buttons."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Biscuit, a scruffy tan terrier, sitting in the grass</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text: Pawsome Rescue, in navy on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    }
+  ]
+}

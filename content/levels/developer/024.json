@@ -1,0 +1,42 @@
+{
+  "id": "developer-024",
+  "hero": "developer",
+  "world": 3,
+  "number": 4,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<h1>Plants that are hard to kill</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "a:focus, button:focus {\n  outline: none;\n}",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.7",
+      "why": "This deletes the focus ring and puts nothing back. Keyboard users can't see where they are on the page.",
+      "fix": "Delete it, or replace it with a strong :focus-visible style."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<button type=\"submit\">Add to cart</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<a href=\"/care\">Read our plant care guide</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    }
+  ]
+}

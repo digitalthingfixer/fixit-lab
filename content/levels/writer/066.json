@@ -1,0 +1,65 @@
+{
+  "id": "writer-066",
+  "hero": "writer",
+  "world": 7,
+  "number": 6,
+  "frame": "slide",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#5b21b6",
+  "deck": "PixelConf 2027: year in review",
+  "parts": [
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    },
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "PixelConf 2027 · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "Purple swoosh graphic decorative element image",
+      "image": "decorative",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.1.1",
+      "why": "Screen readers read this out loud on every slide. It's noise, and it buries the good stuff.",
+      "fix": "Mark the swoosh as decorative so screen readers skip it."
+    },
+    {
+      "label": "Speaker notes",
+      "note": "Read aloud by the presenter",
+      "kind": "speaker-notes",
+      "text": "Everything in red is overdue. Moving on!",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If the presenter only says “in red,” people who can't see the slide, or can't tell red apart, don't know what's overdue.",
+      "fix": "Say it in words: “Two items are overdue: the menu refresh and the new signage.”"
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of attendance by year. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "See the full schedule",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "designer-012",
+  "hero": "designer",
+  "world": 2,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Body text in dark navy: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text: Pawsome Rescue, in navy on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Biscuit, a scruffy tan terrier, sitting in the grass</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px\"><span style=\"background:#ffe2b8;color:#7a4a00;font-weight:700;padding:6px 12px;border-radius:99px\">💬 Help</span></div>",
+      "description": "Help chip in the top left corner. On every other page, help sits in the footer",
+      "slot": "header",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.6",
+      "why": "Help moved. If help shows up on many pages, it has to stay in the same relative order, so people can find it right when they're stuck.",
+      "fix": "Keep help in the same spot on every page."
+    }
+  ]
+}

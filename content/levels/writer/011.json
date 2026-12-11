@@ -1,0 +1,48 @@
+{
+  "id": "writer-011",
+  "hero": "writer",
+  "world": 2,
+  "number": 1,
+  "frame": "browser",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Field label",
+      "note": "The field only accepts MM/DD/YYYY, and nothing says so",
+      "kind": "field-label",
+      "text": "Birthday",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "People have to guess the format, then get rejected. If the field needs a format, the instructions have to say it up front.",
+      "fix": "“Birthday (MM/DD/YYYY).”"
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Order ahead · Bean Scene Café",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Barista pouring a leaf pattern into an oat latte",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    }
+  ]
+}

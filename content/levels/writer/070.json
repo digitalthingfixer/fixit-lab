@@ -1,0 +1,63 @@
+{
+  "id": "writer-070",
+  "hero": "writer",
+  "world": 7,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Compare our savings accounts",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Field label",
+      "note": "For a phone number",
+      "kind": "field-label",
+      "text": "Info",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Info” could mean anything. Labels need to say what goes in the field.",
+      "fix": "“Phone number.”"
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Your money is insured up to $250,000.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Open an account",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "Your routing number should be 9 digits. Check the bottom of a check.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Stuff",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "Headings are signposts. “Stuff” tells people nothing about what's below it.",
+      "fix": "Say what's there: “Interest rates.”"
+    }
+  ]
+}

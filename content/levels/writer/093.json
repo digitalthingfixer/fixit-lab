@@ -1,0 +1,65 @@
+{
+  "id": "writer-093",
+  "hero": "writer",
+  "world": 10,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Pawsome Rescue · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "Purple swoosh graphic decorative element image",
+      "image": "decorative",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.1.1",
+      "why": "Screen readers read this out loud on every slide. It's noise, and it buries the good stuff.",
+      "fix": "Mark the swoosh as decorative so screen readers skip it."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of adoptions by month. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    },
+    {
+      "label": "Alt text for a picture of a customer quote",
+      "kind": "alt-text",
+      "text": "quote",
+      "image": "quote",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The picture is words, and the alt text throws all of them away.",
+      "fix": "Put the actual quote in the alt text, or better, type the quote on the slide as real text."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Adoptions by month: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Read the adoption checklist",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    }
+  ]
+}

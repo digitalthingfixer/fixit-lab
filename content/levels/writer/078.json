@@ -1,0 +1,65 @@
+{
+  "id": "writer-078",
+  "hero": "writer",
+  "world": 8,
+  "number": 8,
+  "frame": "phone",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your order ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Pick a pickup time. We'll text you when it's ready.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Body text",
+      "note": "The page has an audio-only podcast and no transcript",
+      "kind": "body",
+      "text": "Listen to episode 12 above!",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.1",
+      "why": "Audio with no transcript locks out people who are Deaf or hard of hearing, and anyone who can't play sound right now.",
+      "fix": "Post a transcript right under the player."
+    },
+    {
+      "label": "Alt text for a banner that reads “Free pastry with any latte today”",
+      "kind": "alt-text",
+      "text": "banner",
+      "image": "banner",
+      "imageText": "Free pastry with any latte today",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The banner's whole point is the words on it, and the alt text skips them.",
+      "fix": "Use the banner's words: “Free pastry with any latte today”."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Order ahead for pickup",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "See the full menu",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    }
+  ]
+}

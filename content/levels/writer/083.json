@@ -1,0 +1,63 @@
+{
+  "id": "writer-083",
+  "hero": "writer",
+  "world": 9,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Pawsome Rescue · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of adoptions by month. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "None. Two people talk through the whole video, and there are no captions.",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "Without captions, people who are Deaf or hard of hearing miss every word. So does anyone in a loud room.",
+      "fix": "Add accurate captions. Auto-captions are a start, but check them."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Adoptions by month: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "As you can see in the green boxes on the right, we hit every target.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.3.3",
+      "why": "“Green boxes on the right” only works if you can see color and layout. Screen readers don't read “on the right,” and green is invisible to some people.",
+      "fix": "Name the thing: “We hit every target: sales, sign-ups, and retention.”"
+    }
+  ]
+}

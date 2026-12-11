@@ -1,0 +1,62 @@
+{
+  "id": "designer-086",
+  "hero": "designer",
+  "world": 9,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#1f5f3a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#1f5f3a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#1f5f3a;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in forest green with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#f3f4f6;border:1px dashed #9ca3af;padding:8px;font-family:Georgia,serif;font-size:15px;color:#374151;filter:blur(.3px)\">What changed · Why it worked · What&#39;s next <span style=\"font-size:11px;color:#6b7280\">(screenshot)</span></div></div>",
+      "description": "The bullet points are a screenshot of text pasted in as a picture, not real text",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.5",
+      "why": "A picture of words can't be resized, re-colored, or read by every screen reader. It also gets blurry when someone zooms.",
+      "fix": "Type the bullets as real text on the slide."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"overflow:hidden;white-space:nowrap;background:#111827;color:#fff;padding:4px 8px;font-size:14px\">▶ BREAKING: record month ▶ New menu launches ▶ Record month ▶</div></div>",
+      "description": "News ticker along the bottom that scrolls sideways nonstop, with no way to pause it",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.2",
+      "why": "Constant motion pulls focus away from you and your slide. For people with ADHD (hi, it's me) it makes reading anything else nearly impossible.",
+      "fix": "Remove it, or let it stop after 5 seconds, or give people a pause button."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Low light picks at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Low light picks at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text in the corner: Fern & Fig, in forest green",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">A big monstera in a white pot next to a sunny window</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    }
+  ]
+}

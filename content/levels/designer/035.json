@@ -1,0 +1,52 @@
+{
+  "id": "designer-035",
+  "hero": "designer",
+  "world": 4,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:60px\"><span style=\"width:18px;height:40px;background:#2e9b47\"></span><span style=\"width:18px;height:58px;background:#d23a3a\"></span><span style=\"width:18px;height:30px;background:#2e9b47\"></span></div><div style=\"font-size:13px;color:#1b2a44\">■ green = on target · ■ red = missed</div></div>",
+      "description": "Bar chart where red bars mean missed target and green bars mean hit target, explained only by a color key",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "Color alone carries the meaning. Anyone who can't tell this red from this green gets nothing from the chart.",
+      "fix": "Label the bars directly, like “Hit” and “Missed,” or add a pattern to one set."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#7a3e12\">Bean Scene Café</div>",
+      "description": "Logo text: Bean Scene Café, in coffee brown on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Barista pouring a leaf pattern into an oat latte</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    }
+  ]
+}

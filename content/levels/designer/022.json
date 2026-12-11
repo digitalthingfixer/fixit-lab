@@ -1,0 +1,52 @@
+{
+  "id": "designer-022",
+  "hero": "designer",
+  "world": 3,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1b2a44\">Your money is insured up to $250,000.</div>",
+      "description": "Body text in dark navy: Your money is insured up to $250,000.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Readable size, dark color, plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Two people smiling at a laptop at their kitchen table</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44;line-height:1.8\"><div><span style=\"display:inline-block;width:12px;height:12px;border-radius:50%;background:#2e9b47\"></span> Order 1042</div><div><span style=\"display:inline-block;width:12px;height:12px;border-radius:50%;background:#d23a3a\"></span> Order 1043</div></div>",
+      "description": "List of orders with a green dot or a red dot next to each, and no words for the status",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "The dot color is the only clue. About 1 in 12 men can't easily tell this red from this green.",
+      "fix": "Add the status in words, like “Ready” and “Delayed,” and maybe ✓ and ✕."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#0d3a6e;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Open an account</div>",
+      "description": "Main button: Open an account, white text on dark blue",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    }
+  ]
+}

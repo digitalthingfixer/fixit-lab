@@ -1,0 +1,54 @@
+{
+  "id": "writer-034",
+  "hero": "writer",
+  "world": 4,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every plant ships in a reusable pot with care tips.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "ZIP code",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Water when the top inch of soil is dry. That's it.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Alt text for a banner that reads “20% off all ferns”",
+      "kind": "alt-text",
+      "text": "banner",
+      "image": "banner",
+      "imageText": "20% off all ferns",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The banner's whole point is the words on it, and the alt text skips them.",
+      "fix": "Use the banner's words: “20% off all ferns”."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read our plant care guide",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    }
+  ]
+}

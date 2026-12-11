@@ -1,0 +1,64 @@
+{
+  "id": "writer-065",
+  "hero": "writer",
+  "world": 7,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Transfer scheduled ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Error message",
+      "note": "The form needs MM/DD/YYYY",
+      "kind": "error",
+      "text": "Invalid date.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.3",
+      "why": "It says something's wrong but not how to fix it. You know the format you want, so say it.",
+      "fix": "“Enter the date like 03/14/2027.”"
+    },
+    {
+      "label": "Link",
+      "note": "On its own line, nothing around it",
+      "kind": "link",
+      "text": "Click here",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "“Click here” on its own says nothing about where it goes. Screen reader users often pull up a list of just the links.",
+      "fix": "Say the destination: “Compare our savings accounts”."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Open an account",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Social Security number",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "It takes about 10 minutes. Have your ID nearby.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "developer-065",
+  "hero": "developer",
+  "world": 7,
+  "number": 5,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    },
+    {
+      "code": "<img src=\"couple-laptop.jpg\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "There's no alt attribute at all, so lots of screen readers read the file name out loud instead. Any image that means something needs a text alternative.",
+      "fix": "Add alt text that says what matters: alt=\"Two people smiling at a laptop at their kitchen table\"."
+    },
+    {
+      "code": "<a href=\"/savings\">Compare our savings accounts</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<html>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "3.1.1",
+      "why": "No lang attribute, so screen readers guess the language. Guess wrong and every word comes out in the wrong accent.",
+      "fix": "Use <html lang=\"en\">."
+    }
+  ]
+}

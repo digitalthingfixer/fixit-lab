@@ -1,0 +1,63 @@
+{
+  "id": "writer-080",
+  "hero": "writer",
+  "world": 8,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Compare our savings accounts",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Your money is insured up to $250,000.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "It takes about 10 minutes. Have your ID nearby.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Alt text for a bar chart of savings balance over 12 months",
+      "kind": "alt-text",
+      "text": "chart",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The chart has a point, and the alt text hides it.",
+      "fix": "Give the type, topic, and takeaway: “Bar chart of savings balance over 12 months. Peak in July.” Then share the numbers in a table."
+    },
+    {
+      "label": "Captions for a 2-minute talking video",
+      "kind": "captions",
+      "text": "[upbeat music] … [applause]",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "Someone talks for two minutes, and the captions only list sounds. Captions have to include the words people say.",
+      "fix": "Caption every spoken word, plus the sounds that matter."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Open an account",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    }
+  ]
+}

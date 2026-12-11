@@ -1,0 +1,62 @@
+{
+  "id": "writer-072",
+  "hero": "writer",
+  "world": 8,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Plants that are hard to kill",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Easy houseplants · Fern & Fig",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Order status: 🟢",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "A green circle is the whole message. Screen readers say “green circle,” and lots of people can't tell green from red.",
+      "fix": "Say it in words: “Order status: Ready for pickup.”"
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Water when the top inch of soil is dry. That's it.",
+      "isProblem": false,
+      "whyItsFine": "Plain, short, and it says what happens next."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Fern & Fig disclaims any and all liability for plant mortality occurring subsequent to delivery, irrespective of whether care instructions were followed in accordance with the enclosed documentation.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.5",
+      "why": "This needs way more than a lower secondary reading level. This rule is Level AAA, but a plain-language version helps everyone.",
+      "fix": "Add a plain summary above it, in short sentences."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Add to cart",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    }
+  ]
+}

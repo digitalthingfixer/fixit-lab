@@ -1,0 +1,62 @@
+{
+  "id": "designer-079",
+  "hero": "designer",
+  "world": 8,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Pawsome Rescue · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Pawsome Rescue, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:65%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:90%;background:#e8ebef;border:0\"></div></div></div>",
+      "description": "Bar chart with very pale gray bars on white, about 1.2 to 1, and no values written anywhere",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.11",
+      "why": "The bars are the information, and you can barely see them. Graphics people need to understand need 3 to 1 against what's around them.",
+      "fix": "Use a darker fill, add an outline, and write the values on the bars."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #1d4f7a;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick navy bar on the left. Tip: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:repeating-linear-gradient(90deg,#fde047 0 30px,#111827 30px 60px)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Celebration GIF</div></div>",
+      "description": "Animated GIF of a strobing black and yellow celebration that flashes about 6 times a second",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "2.3.1",
+      "why": "Bright flashing more than 3 times a second can trigger seizures. This is the one rule where a mistake can actually hurt someone.",
+      "fix": "Swap it for a still image, or an animation that doesn't flash. Celebrate with confetti instead. I'm biased."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text in the corner: Pawsome Rescue, in navy",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "developer-083",
+  "hero": "developer",
+  "world": 9,
+  "number": 3,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Pawsome Rescue\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<div class=\"btn\" onclick=\"startAdoption()\">Start an adoption</div>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.1.1",
+      "why": "A div with a click handler can't get keyboard focus, and it doesn't say it's a button. Keyboard users can't reach it at all.",
+      "fix": "Use a real <button type=\"button\">Start an adoption</button>."
+    },
+    {
+      "code": "<h1>Meet our adoptable dogs</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<input type=\"text\" id=\"household\">\n<!-- that's the whole field. No label anywhere. -->",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "Nothing labels this field, so it has no name. Screen readers just say “edit text,” and nobody knows what to type.",
+      "fix": "Add <label for=\"household\">Who lives in your home?</label> above it."
+    }
+  ]
+}

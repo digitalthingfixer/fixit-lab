@@ -1,0 +1,50 @@
+{
+  "id": "developer-081",
+  "hero": "developer",
+  "world": 9,
+  "number": 1,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "setTimeout(endSession, 120000);\n// 2 minutes, then everything is cleared. No warning.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.1",
+      "why": "Two minutes, no warning, no way to ask for more time. Slow readers and screen reader users lose everything.",
+      "fix": "Warn before time runs out and let people extend it, or remove the limit."
+    },
+    {
+      "code": "<h1>Plants that are hard to kill</h1>",
+      "isProblem": false,
+      "whyItsFine": "A real heading, so screen reader users can jump straight to it."
+    },
+    {
+      "code": "<img src=\"monstera.jpg\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "There's no alt attribute at all, so lots of screen readers read the file name out loud instead. Any image that means something needs a text alternative.",
+      "fix": "Add alt text that says what matters: alt=\"A big monstera in a white pot next to a sunny window\"."
+    },
+    {
+      "code": "<button type=\"submit\">Add to cart</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<a href=\"/care\">Read our plant care guide</a>",
+      "isProblem": false,
+      "whyItsFine": "The link text says exactly where it goes."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "developer-069",
+  "hero": "developer",
+  "world": 7,
+  "number": 9,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<a href=\"/cart\" tabindex=\"3\">Cart</a>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.3",
+      "why": "A positive tabindex yanks this link out of order, so focus jumps around the page and loses people.",
+      "fix": "Remove tabindex=\"3\" and let the page order decide."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<button type=\"submit\">Start an adoption</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<html>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "3.1.1",
+      "why": "No lang attribute, so screen readers guess the language. Guess wrong and every word comes out in the wrong accent.",
+      "fix": "Use <html lang=\"en\">."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">",
+      "isProblem": false,
+      "whyItsFine": "A real label tied to its field, plus autocomplete. Chef's kiss."
+    }
+  ]
+}

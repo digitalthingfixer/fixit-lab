@@ -1,0 +1,42 @@
+{
+  "id": "developer-029",
+  "hero": "developer",
+  "world": 3,
+  "number": 9,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<button type=\"submit\">Add to cart</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    },
+    {
+      "code": "<a href=\"/cart\" tabindex=\"3\">Cart</a>",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.3",
+      "why": "A positive tabindex yanks this link out of order, so focus jumps around the page and loses people.",
+      "fix": "Remove tabindex=\"3\" and let the page order decide."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    },
+    {
+      "code": "<title>Easy houseplants · Fern & Fig</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    }
+  ]
+}

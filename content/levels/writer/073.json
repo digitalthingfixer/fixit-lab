@@ -1,0 +1,64 @@
+{
+  "id": "writer-073",
+  "hero": "writer",
+  "world": 8,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#7a3e12",
+  "deck": "Bean Scene Café: year in review",
+  "parts": [
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "chart.png",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "A file name isn't a description. Someone who can't see the chart gets nothing from it.",
+      "fix": "Say the takeaway: “Bar chart of drink sales by month. The bars climb steadily and peak in the final month.”"
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Drink sales by month: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    },
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Bean Scene Café · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "“Bar chart” names the thing but not the point. The whole reason the chart is on the slide is missing.",
+      "fix": "Add what the chart shows: the trend, the high point, the surprise."
+    }
+  ]
+}

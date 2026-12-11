@@ -1,0 +1,62 @@
+{
+  "id": "designer-082",
+  "hero": "designer",
+  "world": 9,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: app review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#b4bac2\">Every drink is made to order. Most are ready in 5 minutes.</div>",
+      "description": "Body text in very pale gray on white (about 1.9 to 1): Every drink is made to order. Most are ready in 5 minutes.",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "Pale gray on white is too faint for people with low vision, or anyone on a sunny phone. Regular text needs 4.5 to 1.",
+      "fix": "Use dark gray or navy for body text."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#7a3e12;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Order now</div>",
+      "description": "Main button: Order now, white text on coffee brown",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44;line-height:1.8\"><div><span style=\"display:inline-block;width:12px;height:12px;border-radius:50%;background:#2e9b47\"></span> Order 1042</div><div><span style=\"display:inline-block;width:12px;height:12px;border-radius:50%;background:#d23a3a\"></span> Order 1043</div></div>",
+      "description": "List of orders with a green dot or a red dot next to each, and no words for the status",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "The dot color is the only clue. About 1 in 12 men can't easily tell this red from this green.",
+      "fix": "Add the status in words, like “Ready” and “Delayed,” and maybe ✓ and ✕."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">See the full menu</span></div>",
+      "description": "Sentence with an underlined blue link: See the full menu",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    }
+  ]
+}

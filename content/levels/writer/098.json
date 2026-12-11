@@ -1,0 +1,65 @@
+{
+  "id": "writer-098",
+  "hero": "writer",
+  "world": 10,
+  "number": 8,
+  "frame": "phone",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Who lives in your home?",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Body text",
+      "note": "The page has an audio-only podcast and no transcript",
+      "kind": "body",
+      "text": "Listen to episode 12 above!",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.1",
+      "why": "Audio with no transcript locks out people who are Deaf or hard of hearing, and anyone who can't play sound right now.",
+      "fix": "Post a transcript right under the player."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Adopt a dog · Pawsome Rescue",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Required fields are shown in red.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If red is the only signal, people who can't see red, and screen reader users, can't tell which fields are required.",
+      "fix": "Add “(required)” to each required field's label."
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "Biscuit, a scruffy tan terrier, sitting in the grass",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    }
+  ]
+}

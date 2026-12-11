@@ -1,0 +1,52 @@
+{
+  "id": "writer-044",
+  "hero": "writer",
+  "world": 5,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name for the cup",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Order ahead for pickup",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every drink is made to order. Most are ready in 5 minutes.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Order ahead · Bean Scene Café",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Tap the green button on the right to continue.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.3",
+      "why": "It only works if you can see color and layout. On a phone the button might not be on the right, and screen readers don't announce “green.”",
+      "fix": "Name the button: “Select Order now to continue.”"
+    }
+  ]
+}

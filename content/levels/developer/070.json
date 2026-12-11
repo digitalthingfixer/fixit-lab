@@ -1,0 +1,50 @@
+{
+  "id": "developer-070",
+  "hero": "developer",
+  "world": 7,
+  "number": 10,
+  "frame": "editor",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<button aria-hidden=\"true\" onclick=\"closeModal()\">Close</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "aria-hidden hides it from screen readers, but it can still get focus. Keyboard users land on a button that says nothing.",
+      "fix": "Remove aria-hidden=\"true\"."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<button class=\"icon-close\">\n  <svg viewBox=\"0 0 16 16\">…</svg>\n</button>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.2",
+      "why": "It's an icon with no words and no aria-label. Screen readers announce “button” and nothing else.",
+      "fix": "Add aria-label=\"Close\", or visible text."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<title>Open a savings account · Northwind Bank</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    }
+  ]
+}

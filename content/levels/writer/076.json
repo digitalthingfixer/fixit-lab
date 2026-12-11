@@ -1,0 +1,64 @@
+{
+  "id": "writer-076",
+  "hero": "writer",
+  "world": 8,
+  "number": 6,
+  "frame": "slide",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#5b21b6",
+  "deck": "PixelConf 2027: year in review",
+  "parts": [
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "PixelConf 2027 · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "“Bar chart” names the thing but not the point. The whole reason the chart is on the slide is missing.",
+      "fix": "Add what the chart shows: the trend, the high point, the surprise."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "Captions are on, and they match every word spoken.",
+      "isProblem": false,
+      "whyItsFine": "Accurate captions. People who are Deaf or hard of hearing get the whole story."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Click here",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.4",
+      "why": "When the deck is shared, “Click here” on its own doesn't say where it goes. Screen reader users often pull up a list of links, and it's a list of mysteries.",
+      "fix": "Make the link text say the destination: “See the full schedule.”"
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "(Marked as decorative, so screen readers skip it)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decorative art should be marked decorative. Nailed it."
+    }
+  ]
+}

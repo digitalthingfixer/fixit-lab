@@ -1,0 +1,53 @@
+{
+  "id": "writer-036",
+  "hero": "writer",
+  "world": 4,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of adoptions by month. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Slide 4",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Slide 4” tells you nothing. Screen reader users navigate decks by slide titles, and a list of “Slide 1, Slide 2, Slide 3” is a maze.",
+      "fix": "Give it a real title, like “Adoptions by month: our best year yet.”"
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Read the adoption checklist",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    }
+  ]
+}

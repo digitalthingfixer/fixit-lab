@@ -1,0 +1,50 @@
+{
+  "id": "developer-068",
+  "hero": "developer",
+  "world": 7,
+  "number": 8,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<video src=\"how-we-roast.mp4\" autoplay loop></video>",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.4.2",
+      "why": "It plays sound on its own, forever, with no controls. That talks right over screen readers, and there's no way to stop it.",
+      "fix": "Remove autoplay and add controls, or start it muted."
+    },
+    {
+      "code": "a:focus, button:focus {\n  outline: none;\n}",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.7",
+      "why": "This deletes the focus ring and puts nothing back. Keyboard users can't see where they are on the page.",
+      "fix": "Delete it, or replace it with a strong :focus-visible style."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": "<title>Order ahead · Bean Scene Café</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<button type=\"submit\">Order now</button>",
+      "isProblem": false,
+      "whyItsFine": "A real button with real words. Keyboards and screen readers get it for free."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "developer-015",
+  "hero": "developer",
+  "world": 2,
+  "number": 5,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": ".icon-btn {\n  width: 16px;\n  height: 16px;\n  margin: 2px;\n}",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.8",
+      "why": "16-pixel buttons, 4 pixels apart. That's too small and too crowded for fingers, tremors, and trackpads. AA asks for at least 24 by 24.",
+      "fix": "Make each target at least 24 by 24 CSS pixels. I like 44."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Fern & Fig\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    }
+  ]
+}

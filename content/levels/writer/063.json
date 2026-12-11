@@ -1,0 +1,64 @@
+{
+  "id": "writer-063",
+  "hero": "writer",
+  "world": 7,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#7a3e12",
+  "deck": "Bean Scene Café: year in review",
+  "parts": [
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "See the full menu",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "Captions are on, and they match every word spoken.",
+      "isProblem": false,
+      "whyItsFine": "Accurate captions. People who are Deaf or hard of hearing get the whole story."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Drink sales by month: our best year yet",
+      "isProblem": false,
+      "whyItsFine": "A real title that says what the slide is about. Screen reader users can find it in the slide list."
+    },
+    {
+      "label": "Speaker notes",
+      "note": "Read aloud by the presenter",
+      "kind": "speaker-notes",
+      "text": "Everything in red is overdue. Moving on!",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If the presenter only says “in red,” people who can't see the slide, or can't tell red apart, don't know what's overdue.",
+      "fix": "Say it in words: “Two items are overdue: the menu refresh and the new signage.”"
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "What changed · Why it worked · What we'll try next",
+      "isProblem": false,
+      "whyItsFine": "Short, plain bullets. Easy to scan."
+    },
+    {
+      "label": "Alt text for a picture of a customer quote",
+      "kind": "alt-text",
+      "text": "quote",
+      "image": "quote",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The picture is words, and the alt text throws all of them away.",
+      "fix": "Put the actual quote in the alt text, or better, type the quote on the slide as real text."
+    }
+  ]
+}

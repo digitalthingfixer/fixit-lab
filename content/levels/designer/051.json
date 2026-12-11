@@ -1,0 +1,62 @@
+{
+  "id": "designer-051",
+  "hero": "designer",
+  "world": 6,
+  "number": 1,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\"><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px;margin-bottom:4px\">⋮⋮ 1. Morning</div><div style=\"border:2px solid #6b7280;border-radius:8px;padding:8px\">⋮⋮ 2. Afternoon</div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">Drag to reorder</div></div>",
+      "description": "List you can only reorder by dragging the dotted handles. No buttons to move items",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.7",
+      "why": "Dragging is hard with a tremor, a head pointer, or one finger. If dragging does something, there has to be a single tap or click way too.",
+      "fix": "Add Move up and Move down buttons."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#0d3a6e;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Open an account</div>",
+      "description": "Main button: Open an account, white text on dark blue",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Open a savings account</div>",
+      "description": "Heading: Open a savings account, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:80px;border-radius:8px;background:linear-gradient(135deg,#e9f2fb,#cfe3f5);padding:22px 14px;color:#fff;font-weight:700;font-size:18px\">Earn 4% for your first year</div></div>",
+      "description": "Photo of a pale sky with white text on top: Earn 4% for your first year. About 1.4 to 1 contrast",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky almost disappears. Large text needs at least 3 to 1, and this is way under.",
+      "fix": "Put the words on a solid dark band, or move them off the photo."
+    }
+  ]
+}

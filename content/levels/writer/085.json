@@ -1,0 +1,64 @@
+{
+  "id": "writer-085",
+  "hero": "writer",
+  "world": 9,
+  "number": 5,
+  "frame": "phone",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Session added to your schedule ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name on your badge",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    },
+    {
+      "label": "Error message",
+      "note": "The form needs MM/DD/YYYY",
+      "kind": "error",
+      "text": "Invalid date.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.3",
+      "why": "It says something's wrong but not how to fix it. You know the format you want, so say it.",
+      "fix": "“Enter the date like 03/14/2027.”"
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Tap the green button on the right to continue.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.3",
+      "why": "It only works if you can see color and layout. On a phone the button might not be on the right, and screen readers don't announce “green.”",
+      "fix": "Name the button: “Select Get tickets to continue.”"
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every talk has live captions and a sign language interpreter.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    }
+  ]
+}

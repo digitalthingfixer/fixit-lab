@@ -1,0 +1,52 @@
+{
+  "id": "designer-050",
+  "hero": "designer",
+  "world": 5,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;display:inline-block;background:#1d4f7a;color:#fff;font-weight:700;font-size:18px;padding:12px 22px;border-radius:10px\">Start an adoption</div>",
+      "description": "Main button: Start an adoption, white text on navy",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Solid color, white text, strong contrast, and a big target."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-weight:700;font-size:15px;color:#1b2a44;margin-bottom:4px\">Email</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;background:#fff\"></div></div>",
+      "description": "Email field with a visible label above and a medium gray border",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "A visible label, and a border dark enough to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Biscuit, a scruffy tan terrier, sitting in the grass</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px\"><span style=\"color:#1a7f37;font-weight:700\">✓ Saved</span></div>",
+      "description": "Dark green check mark and the word Saved",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "An icon plus a word, so color isn't doing the job alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#222;color:#fff;font-size:14px;padding:12px\">🍪 We use cookies. This bar is stuck here. <u>OK</u></div></div>",
+      "description": "Cookie banner stuck to the bottom of the screen. When you Tab down the page, it completely covers the link that has focus",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.11",
+      "why": "At AA, the thing with keyboard focus can't be completely hidden by stuff you added, like a sticky banner.",
+      "fix": "Let people close the banner, and leave room so focused items scroll clear of it."
+    }
+  ]
+}

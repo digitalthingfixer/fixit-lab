@@ -1,0 +1,62 @@
+{
+  "id": "designer-096",
+  "hero": "designer",
+  "world": 10,
+  "number": 6,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text in the corner: Fern & Fig, in forest green",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:#1f2937;display:grid;place-items:center;color:#fff;font-size:22px\">▶</div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Interview clip · 2:10 · no CC button</div></div>",
+      "description": "Embedded interview video, 2 minutes 10 seconds, with people talking and no captions",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.2",
+      "why": "If you can't hear it, you miss all of it. Captions help Deaf and hard of hearing folks, and everyone in a noisy room.",
+      "fix": "Add captions before you present or share the deck."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #1f5f3a;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every plant ships in a reusable pot with care tips.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick forest green bar on the left. Tip: Every plant ships in a reusable pot with care tips.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Fern & Fig · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Fern & Fig, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:linear-gradient(120deg,#f8fafc,#dbeafe 60%,#f1f5f9);padding:10px;border-radius:8px;color:#fff;font-weight:800;font-size:26px\">Low light picks at a glance</div></div>",
+      "description": "Slide title in white text over a pale sky photo: Low light picks at a glance. About 1.3 to 1 contrast",
+      "slot": "title",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky nearly vanishes, even on a big screen. Projectors make it worse because they wash colors out.",
+      "fix": "Use dark text, or put the title on a solid dark band."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#1f5f3a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#1f5f3a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#1f5f3a;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in forest green with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    }
+  ]
+}

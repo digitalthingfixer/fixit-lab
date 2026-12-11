@@ -1,0 +1,62 @@
+{
+  "id": "designer-057",
+  "hero": "designer",
+  "world": 6,
+  "number": 7,
+  "frame": "browser",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1b2a44\">Need help? <span style=\"color:#1a56b0;text-decoration:underline\">Chat with us</span></div>",
+      "description": "Footer help link: Need help? Chat with us, in the same spot as every other page",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Help sits in the same place on every page. Consistent and easy to find."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Get your ticket</div>",
+      "description": "Heading: Get your ticket, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:60px;border-radius:8px;background:linear-gradient(90deg,#e9e1ff,#ffe6d8)\"></div><div style=\"font-size:13px;color:#4b5b75;margin-top:4px\">● ○ ○ ○</div></div>",
+      "description": "Carousel that slides to the next promo every 3 seconds, forever, with no pause button",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.2.2",
+      "why": "Moving content that starts on its own and lasts more than 5 seconds needs a way to pause it. Otherwise it pulls attention and moves before people finish reading.",
+      "fix": "Add a pause button, or don't auto-advance."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;color:#5b21b6\">PixelConf 2027</div>",
+      "description": "Logo text: PixelConf 2027, in deep purple on white",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "Dark text with plenty of contrast."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#222;color:#fff;font-size:14px;padding:12px\">🍪 We use cookies. This bar is stuck here. <u>OK</u></div></div>",
+      "description": "Cookie banner stuck to the bottom of the screen. When you Tab down the page, it completely covers the link that has focus",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.11",
+      "why": "At AA, the thing with keyboard focus can't be completely hidden by stuff you added, like a sticky banner.",
+      "fix": "Let people close the banner, and leave room so focused items scroll clear of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">See the full schedule</span></div>",
+      "description": "Sentence with an underlined blue link: See the full schedule",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    }
+  ]
+}

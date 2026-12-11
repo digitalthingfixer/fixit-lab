@@ -1,0 +1,53 @@
+{
+  "id": "writer-042",
+  "hero": "writer",
+  "world": 5,
+  "number": 2,
+  "frame": "phone",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Tickets · PixelConf 2027",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Get your ticket",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "IMG_4021_conf_final.jpg",
+      "image": "photo",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "A file name isn't a description. Screen reader users get a string of numbers instead of the photo.",
+      "fix": "Describe what matters: “A speaker on stage in front of a giant pixel-art slide”."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every talk has live captions and a sign language interpreter.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Session added to your schedule ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    }
+  ]
+}

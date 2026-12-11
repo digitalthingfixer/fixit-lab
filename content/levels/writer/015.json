@@ -1,0 +1,46 @@
+{
+  "id": "writer-015",
+  "hero": "writer",
+  "world": 2,
+  "number": 5,
+  "frame": "phone",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "ZIP code",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read our plant care guide",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Error message",
+      "note": "The form has 6 fields, and nothing else marks the wrong one",
+      "kind": "error",
+      "text": "There were errors. Please check the form.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.1",
+      "why": "Which field? What error? People have to hunt through the whole form.",
+      "fix": "Name each field and the problem: “Email: add an @.”"
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Easy houseplants · Fern & Fig",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    }
+  ]
+}

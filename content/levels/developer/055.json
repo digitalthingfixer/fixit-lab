@@ -1,0 +1,50 @@
+{
+  "id": "developer-055",
+  "hero": "developer",
+  "world": 6,
+  "number": 5,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<video src=\"biscuit-meets-kids.mp4\" autoplay loop></video>",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.4.2",
+      "why": "It plays sound on its own, forever, with no controls. That talks right over screen readers, and there's no way to stop it.",
+      "fix": "Remove autoplay and add controls, or start it muted."
+    },
+    {
+      "code": "<img src=\"divider.svg\" alt=\"\">",
+      "isProblem": false,
+      "whyItsFine": "Empty alt on pure decoration tells screen readers to skip it. Exactly right."
+    },
+    {
+      "code": ".icon-btn {\n  width: 16px;\n  height: 16px;\n  margin: 2px;\n}",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.8",
+      "why": "16-pixel buttons, 4 pixels apart. That's too small and too crowded for fingers, tremors, and trackpads. AA asks for at least 24 by 24.",
+      "fix": "Make each target at least 24 by 24 CSS pixels. I like 44."
+    },
+    {
+      "code": "<img src=\"logo.svg\" alt=\"Pawsome Rescue\">",
+      "isProblem": false,
+      "whyItsFine": "Short alt text that says what the logo says. Perfect."
+    },
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "writer-062",
+  "hero": "writer",
+  "world": 7,
+  "number": 2,
+  "frame": "phone",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Body text",
+      "note": "The page has an audio-only podcast and no transcript",
+      "kind": "body",
+      "text": "Listen to episode 12 above!",
+      "isProblem": true,
+      "letter": "H",
+      "criterion": "1.2.1",
+      "why": "Audio with no transcript locks out people who are Deaf or hard of hearing, and anyone who can't play sound right now.",
+      "fix": "Post a transcript right under the player."
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your cart ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "IMG_4021_garden_final.jpg",
+      "image": "photo",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "A file name isn't a description. Screen reader users get a string of numbers instead of the photo.",
+      "fix": "Describe what matters: “A big monstera in a white pot next to a sunny window”."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Plants that are hard to kill",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "We only ship to ZIP codes with 5 digits, like 30301.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    }
+  ]
+}

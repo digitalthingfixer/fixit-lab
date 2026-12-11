@@ -1,0 +1,45 @@
+{
+  "id": "writer-017",
+  "hero": "writer",
+  "world": 2,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Meet our adoptable dogs",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "Read the adoption checklist",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Start an adoption",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Required fields are shown in red.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If red is the only signal, people who can't see red, and screen reader users, can't tell which fields are required.",
+      "fix": "Add “(required)” to each required field's label."
+    }
+  ]
+}

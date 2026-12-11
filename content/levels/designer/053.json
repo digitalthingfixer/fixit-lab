@@ -1,0 +1,62 @@
+{
+  "id": "designer-053",
+  "hero": "designer",
+  "world": 6,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:65%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:90%;background:#e8ebef;border:0\"></div></div></div>",
+      "description": "Bar chart with very pale gray bars on white, about 1.2 to 1, and no values written anywhere",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.11",
+      "why": "The bars are the information, and you can barely see them. Graphics people need to understand need 3 to 1 against what's around them.",
+      "fix": "Use a darker fill, add an outline, and write the values on the bars."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Fern & Fig · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Fern & Fig, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #1f5f3a;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every plant ships in a reusable pot with care tips.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick forest green bar on the left. Tip: Every plant ships in a reusable pot with care tips.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text in the corner: Fern & Fig, in forest green",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Low light picks at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Low light picks at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#f3f4f6;border:1px dashed #9ca3af;padding:8px;font-family:Georgia,serif;font-size:15px;color:#374151;filter:blur(.3px)\">What changed · Why it worked · What&#39;s next <span style=\"font-size:11px;color:#6b7280\">(screenshot)</span></div></div>",
+      "description": "The bullet points are a screenshot of text pasted in as a picture, not real text",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.5",
+      "why": "A picture of words can't be resized, re-colored, or read by every screen reader. It also gets blurry when someone zooms.",
+      "fix": "Type the bullets as real text on the slide."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "designer-069",
+  "hero": "designer",
+  "world": 7,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Biscuit, a scruffy tan terrier, sitting in the grass</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1d4f7a\">Pawsome Rescue</div>",
+      "description": "Logo text in the corner: Pawsome Rescue, in navy",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#1d4f7a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#1d4f7a;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#1d4f7a;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in navy with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;background:#eef4ff;border-left:6px solid #1d4f7a;padding:8px 10px;font-size:16px;color:#1b2a44\"><b>Tip:</b> Every dog is vaccinated and microchipped before going home.</div>",
+      "description": "Callout box: dark text on a pale blue tint with a thick navy bar on the left. Tip: Every dog is vaccinated and microchipped before going home.",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark text on a light tint. The bar is extra, not the only clue."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:linear-gradient(120deg,#f8fafc,#dbeafe 60%,#f1f5f9);padding:10px;border-radius:8px;color:#fff;font-weight:800;font-size:26px\">Puppies at a glance</div></div>",
+      "description": "Slide title in white text over a pale sky photo: Puppies at a glance. About 1.3 to 1 contrast",
+      "slot": "title",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky nearly vanishes, even on a big screen. Projectors make it worse because they wash colors out.",
+      "fix": "Use dark text, or put the title on a solid dark band."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:10px;color:#d1d5db\">Pawsome Rescue · 4 of 12 · Confidential</div>",
+      "description": "Footer in tiny, very pale gray text, about 1.5 to 1: Pawsome Rescue, 4 of 12, Confidential",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "If it's worth putting on the slide, it's worth being readable. This is about 1.5 to 1.",
+      "fix": "Darken the footer text to at least 4.5 to 1."
+    }
+  ]
+}

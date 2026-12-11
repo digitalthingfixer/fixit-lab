@@ -1,0 +1,64 @@
+{
+  "id": "writer-059",
+  "hero": "writer",
+  "world": 6,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#7a3e12",
+  "deck": "Bean Scene Café: year in review",
+  "parts": [
+    {
+      "label": "Footer",
+      "kind": "footer",
+      "text": "Bean Scene Café · Slide 4 of 12",
+      "isProblem": false,
+      "whyItsFine": "Slide numbers help everyone keep their place."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of drink sales by month. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    },
+    {
+      "label": "Bullet points",
+      "kind": "bullets",
+      "text": "YoY CAGR beat the KPI per the OKRs.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.4",
+      "why": "Four abbreviations in one line. Anyone new to the team, or reading in a second language, is lost.",
+      "fix": "Spell them out the first time, or just say it plainly: “We grew faster than our goal.”"
+    },
+    {
+      "label": "Alt text for a picture of a customer quote",
+      "kind": "alt-text",
+      "text": "quote",
+      "image": "quote",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The picture is words, and the alt text throws all of them away.",
+      "fix": "Put the actual quote in the alt text, or better, type the quote on the slide as real text."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "See the full menu",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    },
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "Captions are on, and they match every word spoken.",
+      "isProblem": false,
+      "whyItsFine": "Accurate captions. People who are Deaf or hard of hearing get the whole story."
+    }
+  ]
+}

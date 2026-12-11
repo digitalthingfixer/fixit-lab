@@ -1,0 +1,63 @@
+{
+  "id": "writer-067",
+  "hero": "writer",
+  "world": 7,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "decorative purple swirly line divider graphic",
+      "image": "decorative",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "Pure decoration should be skipped. This makes screen reader users sit through a description of a squiggle.",
+      "fix": "Leave the alt text empty, or mark it decorative."
+    },
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Easy houseplants · Fern & Fig",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Plants that are hard to kill",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Apply NPK 10-10-10 per the IPM schedule; avoid EC spikes.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.1.4",
+      "why": "Unexplained abbreviations lock out anyone who doesn't already know them. This one is Level AAA, but it's a cheap fix.",
+      "fix": "Spell each one out the first time, or swap it for plain words."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Added to your cart ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Error message",
+      "kind": "error",
+      "text": "We only ship to ZIP codes with 5 digits, like 30301.",
+      "isProblem": false,
+      "whyItsFine": "It says what's wrong and how to fix it, without blame."
+    }
+  ]
+}

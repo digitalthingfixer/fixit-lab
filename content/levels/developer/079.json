@@ -1,0 +1,50 @@
+{
+  "id": "developer-079",
+  "hero": "developer",
+  "world": 8,
+  "number": 9,
+  "frame": "editor",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1d4f7a",
+  "url": "pawsome.example",
+  "parts": [
+    {
+      "code": "<a class=\"skip-link\" href=\"#main\">Skip to main content</a>",
+      "isProblem": false,
+      "whyItsFine": "A skip link, so keyboard users don't tab through the whole menu every time."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<select onchange=\"location = this.value\">",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.2.2",
+      "why": "Picking an option loads a new page right away. Keyboard users arrowing through the list get thrown to the first page they touch.",
+      "fix": "Add a Go button, and only navigate when it's pressed."
+    },
+    {
+      "code": "<p id=\"saved-msg\" role=\"status\"></p>",
+      "isProblem": false,
+      "whyItsFine": "A status region, so updates get announced without stealing focus."
+    },
+    {
+      "code": ".icon-btn {\n  width: 16px;\n  height: 16px;\n  margin: 2px;\n}",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.5.8",
+      "why": "16-pixel buttons, 4 pixels apart. That's too small and too crowded for fingers, tremors, and trackpads. AA asks for at least 24 by 24.",
+      "fix": "Make each target at least 24 by 24 CSS pixels. I like 44."
+    }
+  ]
+}

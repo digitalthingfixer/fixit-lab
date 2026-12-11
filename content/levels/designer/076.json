@@ -1,0 +1,62 @@
+{
+  "id": "designer-076",
+  "hero": "designer",
+  "world": 8,
+  "number": 6,
+  "frame": "slide",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#5b21b6",
+  "deck": "PixelConf 2027: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">A speaker on stage in front of a giant pixel-art slide</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:50%;background:#d23a3a;border:0\"></div><div style=\"flex:1;height:80%;background:#2e9b47;border:0\"></div><div style=\"flex:1;height:35%;background:#d23a3a;border:0\"></div></div><div style=\"font-size:13px;color:#1b2a44;margin-top:4px\"><span style=\"color:#2e9b47\">■</span> on target <span style=\"color:#d23a3a\">■</span> missed</div></div>",
+      "description": "Bar chart where red bars mean missed and green bars mean on target. The legend uses colored squares only",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "Red and green are the classic pair that many colorblind people can't tell apart. The color is the only clue.",
+      "fix": "Add labels on the bars, or patterns, or a ✓ and ✕ above each one."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Speakers at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Speakers at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#5b21b6\">PixelConf 2027</div>",
+      "description": "Logo text in the corner: PixelConf 2027, in deep purple",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:65%;background:#e8ebef;border:0\"></div><div style=\"flex:1;height:90%;background:#e8ebef;border:0\"></div></div></div>",
+      "description": "Bar chart with very pale gray bars on white, about 1.2 to 1, and no values written anywhere",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.11",
+      "why": "The bars are the information, and you can barely see them. Graphics people need to understand need 3 to 1 against what's around them.",
+      "fix": "Use a darker fill, add an outline, and write the values on the bars."
+    }
+  ]
+}

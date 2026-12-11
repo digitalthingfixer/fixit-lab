@@ -1,0 +1,62 @@
+{
+  "id": "designer-070",
+  "hero": "designer",
+  "world": 7,
+  "number": 10,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Design review! Tap each part of this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;padding:10px;color:#9ca3af;font-size:15px\">Social Security number</div><div style=\"border:2px solid #6b7280;border-radius:8px;height:40px;padding:10px;color:#9ca3af;font-size:15px;margin-top:6px\">Email</div></div>",
+      "description": "Two fields with gray placeholder text inside, Social Security number and Email, and no labels above them",
+      "slot": "body",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.2",
+      "why": "Placeholder text vanishes the moment someone types, so they forget what the field was for. Easy to lose track, especially with ADHD or memory issues.",
+      "fix": "Put a real label above every field, and keep it there."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:24px;color:#1b2a44\">Open a savings account</div>",
+      "description": "Heading: Open a savings account, dark navy on white",
+      "slot": "heading",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and clear."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\">Questions? <span style=\"color:#1a56b0;text-decoration:underline\">Compare our savings accounts</span></div>",
+      "description": "Sentence with an underlined blue link: Compare our savings accounts",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Blue and underlined, so it doesn't depend on color alone."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#1b2a44\"><span style=\"font-weight:700;text-decoration:underline;margin-right:14px\">Home</span><span style=\"margin-right:14px\">Shop</span><span>About</span></div>",
+      "description": "Menu: Home, Shop, About. Home is bold and underlined to show it's the current page",
+      "slot": "header",
+      "isProblem": false,
+      "whyItsFine": "The current page shows with bold and an underline, not just a color."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">Two people smiling at a laptop at their kitchen table</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:#222;color:#fff;font-size:14px;padding:12px\">🍪 We use cookies. This bar is stuck here. <u>OK</u></div></div>",
+      "description": "Cookie banner stuck to the bottom of the screen. When you Tab down the page, it completely covers the link that has focus",
+      "slot": "footer",
+      "isProblem": true,
+      "letter": "I",
+      "criterion": "2.4.11",
+      "why": "At AA, the thing with keyboard focus can't be completely hidden by stuff you added, like a sticky banner.",
+      "fix": "Let people close the banner, and leave room so focused items scroll clear of it."
+    }
+  ]
+}

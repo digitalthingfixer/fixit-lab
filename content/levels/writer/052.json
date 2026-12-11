@@ -1,0 +1,64 @@
+{
+  "id": "writer-052",
+  "hero": "writer",
+  "world": 6,
+  "number": 2,
+  "frame": "phone",
+  "brand": "PixelConf 2027",
+  "title": "PixelConf 2027: app review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#5b21b6",
+  "url": "pixelconf.example",
+  "parts": [
+    {
+      "label": "Page title",
+      "kind": "page-title",
+      "text": "Tickets · PixelConf 2027",
+      "isProblem": false,
+      "whyItsFine": "It says what this page is, then whose site it is."
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Order status: 🟢",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "A green circle is the whole message. Screen readers say “green circle,” and lots of people can't tell green from red.",
+      "fix": "Say it in words: “Order status: Ready for pickup.”"
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every talk has live captions and a sign language interpreter.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "A speaker on stage in front of a giant pixel-art slide",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name on your badge",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Error message",
+      "note": "The form needs MM/DD/YYYY",
+      "kind": "error",
+      "text": "Invalid date.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "3.3.3",
+      "why": "It says something's wrong but not how to fix it. You know the format you want, so say it.",
+      "fix": "“Enter the date like 03/14/2027.”"
+    }
+  ]
+}

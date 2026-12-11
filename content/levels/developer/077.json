@@ -1,0 +1,50 @@
+{
+  "id": "developer-077",
+  "hero": "developer",
+  "world": 8,
+  "number": 7,
+  "frame": "editor",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "code": "<div id=\"toast\"></div>\n…\ntoast.textContent = \"Added to your cart\";",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "4.1.3",
+      "why": "The message shows up on screen, but the div isn't a live region, so screen readers never announce it.",
+      "fix": "Add role=\"status\" to the div."
+    },
+    {
+      "code": "@media (prefers-reduced-motion: reduce) {\n  * { animation: none; }\n}",
+      "isProblem": false,
+      "whyItsFine": "It turns animation off for people who asked their device for less motion. Lovely."
+    },
+    {
+      "code": "<tr><td><b>Plan</b></td><td><b>Price</b></td></tr>",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.3.1",
+      "why": "The header row is just bold cells. Screen readers can't tell which header goes with each value.",
+      "fix": "Use <th scope=\"col\"> for header cells."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<title>Easy houseplants · Fern & Fig</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<nav aria-label=\"Main\">",
+      "isProblem": false,
+      "whyItsFine": "A labeled navigation landmark. Screen reader users can jump right to it."
+    }
+  ]
+}

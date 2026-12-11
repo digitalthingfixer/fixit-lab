@@ -1,0 +1,52 @@
+{
+  "id": "designer-043",
+  "hero": "designer",
+  "world": 5,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#1f5f3a",
+  "deck": "Fern & Fig: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5;color:#1b2a44\"><ul style=\"margin:0;padding-left:20px\"><li>What changed</li><li>Why it worked</li><li>What&#39;s next</li></ul></div>",
+      "description": "Three bullets in dark navy, 18 point: What changed, Why it worked, What's next",
+      "slot": "body",
+      "isProblem": false,
+      "whyItsFine": "Dark, readable, and only three bullets. Lovely."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#1f5f3a\">Fern & Fig</div>",
+      "description": "Logo text in the corner: Fern & Fig, in forest green",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:26px;color:#1b2a44\">Low light picks at a glance</div>",
+      "description": "Slide title in big dark navy text on white: Low light picks at a glance",
+      "slot": "title",
+      "isProblem": false,
+      "whyItsFine": "Big, dark, and the first thing you see."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:50%;background:#d23a3a;border:0\"></div><div style=\"flex:1;height:80%;background:#2e9b47;border:0\"></div><div style=\"flex:1;height:35%;background:#d23a3a;border:0\"></div></div><div style=\"font-size:13px;color:#1b2a44;margin-top:4px\"><span style=\"color:#2e9b47\">■</span> on target <span style=\"color:#d23a3a\">■</span> missed</div></div>",
+      "description": "Bar chart where red bars mean missed and green bars mean on target. The legend uses colored squares only",
+      "slot": "media",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "Red and green are the classic pair that many colorblind people can't tell apart. The color is the only clue.",
+      "fix": "Add labels on the bars, or patterns, or a ✓ and ✕ above each one."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"height:70px;border-radius:8px;background:linear-gradient(135deg,#cfe3f5,#9fc3e6)\"></div><div style=\"font-size:14px;color:#1b2a44;margin-top:6px\">A big monstera in a white pot next to a sunny window</div></div>",
+      "description": "Photo with a dark caption underneath it",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "The words sit under the photo, not on top of it."
+    }
+  ]
+}

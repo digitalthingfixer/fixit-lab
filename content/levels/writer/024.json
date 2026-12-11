@@ -1,0 +1,53 @@
+{
+  "id": "writer-024",
+  "hero": "writer",
+  "world": 3,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Fern & Fig",
+  "title": "Fern & Fig: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#1f5f3a",
+  "url": "fernandfig.example",
+  "parts": [
+    {
+      "label": "Alt text for the main photo",
+      "kind": "alt-text",
+      "text": "A big monstera in a white pot next to a sunny window",
+      "image": "photo",
+      "isProblem": false,
+      "whyItsFine": "It says what matters in the photo, briefly."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Every plant ships in a reusable pot with care tips.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Tap the green button on the right to continue.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.3",
+      "why": "It only works if you can see color and layout. On a phone the button might not be on the right, and screen readers don't announce “green.”",
+      "fix": "Name the button: “Select Add to cart to continue.”"
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "ZIP code",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Add to cart",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    }
+  ]
+}

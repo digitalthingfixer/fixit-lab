@@ -1,0 +1,64 @@
+{
+  "id": "writer-097",
+  "hero": "writer",
+  "world": 10,
+  "number": 7,
+  "frame": "browser",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Required fields are shown in red.",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.1",
+      "why": "If red is the only signal, people who can't see red, and screen reader users, can't tell which fields are required.",
+      "fix": "Add “(required)” to each required field's label."
+    },
+    {
+      "label": "Link",
+      "kind": "link",
+      "text": "See the full menu",
+      "isProblem": false,
+      "whyItsFine": "The link text says where it goes."
+    },
+    {
+      "label": "Alt text for a bar chart of drink sales by month",
+      "kind": "alt-text",
+      "text": "chart",
+      "image": "chart",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "The chart has a point, and the alt text hides it.",
+      "fix": "Give the type, topic, and takeaway: “Bar chart of drink sales by month. Peak in July.” Then share the numbers in a table."
+    },
+    {
+      "label": "Button",
+      "kind": "button",
+      "text": "Order now",
+      "isProblem": false,
+      "whyItsFine": "A clear verb that says what happens."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Name for the cup",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "(empty, marked as decorative)",
+      "image": "decorative",
+      "isProblem": false,
+      "whyItsFine": "Decoration should be skipped by screen readers. Exactly right."
+    }
+  ]
+}

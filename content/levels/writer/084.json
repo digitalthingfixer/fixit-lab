@@ -1,0 +1,63 @@
+{
+  "id": "writer-084",
+  "hero": "writer",
+  "world": 9,
+  "number": 4,
+  "frame": "browser",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: web page review",
+  "prompt": "Copy review! Tap each bit of writing on this screen that would lock someone out.",
+  "accent": "#0d3a6e",
+  "url": "northwind.example",
+  "parts": [
+    {
+      "label": "Heading",
+      "kind": "heading",
+      "text": "Open a savings account",
+      "isProblem": false,
+      "whyItsFine": "It says exactly what this page is for."
+    },
+    {
+      "label": "Instructions",
+      "kind": "instructions",
+      "text": "Tap the green button on the right to continue.",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.3",
+      "why": "It only works if you can see color and layout. On a phone the button might not be on the right, and screen readers don't announce “green.”",
+      "fix": "Name the button: “Select Open an account to continue.”"
+    },
+    {
+      "label": "Status message",
+      "kind": "status",
+      "text": "Transfer scheduled ✓",
+      "isProblem": false,
+      "whyItsFine": "Words plus a check mark, so it doesn't rely on color."
+    },
+    {
+      "label": "Field label",
+      "kind": "field-label",
+      "text": "Social Security number",
+      "isProblem": false,
+      "whyItsFine": "Plain and specific. People know what to type."
+    },
+    {
+      "label": "Body text",
+      "kind": "body",
+      "text": "Your money is insured up to $250,000.",
+      "isProblem": false,
+      "whyItsFine": "Short sentences, plain words."
+    },
+    {
+      "label": "Alt text for a decorative divider",
+      "kind": "alt-text",
+      "text": "decorative purple swirly line divider graphic",
+      "image": "decorative",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.1.1",
+      "why": "Pure decoration should be skipped. This makes screen reader users sit through a description of a squiggle.",
+      "fix": "Leave the alt text empty, or mark it decorative."
+    }
+  ]
+}

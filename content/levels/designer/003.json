@@ -1,0 +1,45 @@
+{
+  "id": "designer-003",
+  "hero": "designer",
+  "world": 1,
+  "number": 3,
+  "frame": "slide",
+  "brand": "Northwind Bank",
+  "title": "Northwind Bank: slide review",
+  "prompt": "Slide review! Tap each part of this slide that would lock someone out.",
+  "accent": "#0d3a6e",
+  "deck": "Northwind Bank: year in review",
+  "parts": [
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"display:flex;align-items:flex-end;gap:8px;height:70px;border-bottom:2px solid #1b2a44\"><div style=\"flex:1;height:40%;background:#0d3a6e;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:65%;background:#0d3a6e;border:2px solid #1b2a44\"></div><div style=\"flex:1;height:90%;background:#0d3a6e;border:2px solid #1b2a44\"></div></div><div style=\"display:flex;justify-content:space-between;font-size:13px;color:#1b2a44;margin-top:4px\"><span>Jan 40</span><span>Jun 65</span><span>Dec 90</span></div></div>",
+      "description": "Bar chart in dark blue with dark outlines, and every bar labeled with its month and value",
+      "slot": "media",
+      "isProblem": false,
+      "whyItsFine": "Strong bars, and the numbers are written right on the chart."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;\"><div style=\"background:linear-gradient(120deg,#f8fafc,#dbeafe 60%,#f1f5f9);padding:10px;border-radius:8px;color:#fff;font-weight:800;font-size:26px\">Interest rates at a glance</div></div>",
+      "description": "Slide title in white text over a pale sky photo: Interest rates at a glance. About 1.3 to 1 contrast",
+      "slot": "title",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.3",
+      "why": "White on pale sky nearly vanishes, even on a big screen. Projectors make it worse because they wash colors out.",
+      "fix": "Use dark text, or put the title on a solid dark band."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#4b5563\">Northwind Bank · 4 of 12</div>",
+      "description": "Footer in medium-dark gray: Northwind Bank, 4 of 12",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Small, but still dark enough to read."
+    },
+    {
+      "picture": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px;color:#0d3a6e\">Northwind Bank</div>",
+      "description": "Logo text in the corner: Northwind Bank, in dark blue",
+      "slot": "footer",
+      "isProblem": false,
+      "whyItsFine": "Dark enough, and it isn't in anyone's way."
+    }
+  ]
+}

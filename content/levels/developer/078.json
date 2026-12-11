@@ -1,0 +1,50 @@
+{
+  "id": "developer-078",
+  "hero": "developer",
+  "world": 8,
+  "number": 8,
+  "frame": "editor",
+  "brand": "Bean Scene Café",
+  "title": "Bean Scene Café: code review",
+  "prompt": "Code review! Tap each line that would lock someone out.",
+  "accent": "#7a3e12",
+  "url": "beanscene.example",
+  "parts": [
+    {
+      "code": "button:focus-visible {\n  outline: 3px solid #1f63b8;\n  outline-offset: 3px;\n}",
+      "isProblem": false,
+      "whyItsFine": "A big, obvious focus ring for keyboard users. Keep it."
+    },
+    {
+      "code": "<title>Order ahead · Bean Scene Café</title>",
+      "isProblem": false,
+      "whyItsFine": "A page title that says what this page is. Great for tabs and screen readers."
+    },
+    {
+      "code": "<meta name=\"viewport\"\n  content=\"width=device-width, maximum-scale=1, user-scalable=no\">",
+      "isProblem": true,
+      "letter": "S",
+      "criterion": "1.4.4",
+      "why": "This blocks pinch zoom on phones. People who need bigger text are stuck at the size you picked.",
+      "fix": "Use content=\"width=device-width, initial-scale=1\" and nothing else."
+    },
+    {
+      "code": "<html lang=\"en\">",
+      "isProblem": false,
+      "whyItsFine": "It sets the page language, so screen readers pronounce words right."
+    },
+    {
+      "code": "<tr><th scope=\"col\">Plan</th><th scope=\"col\">Price</th></tr>",
+      "isProblem": false,
+      "whyItsFine": "Real table headers, so each cell gets read with its header."
+    },
+    {
+      "code": "<label for=\"phone\">Phone</label>\n<input id=\"phone\" type=\"tel\">",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "1.3.5",
+      "why": "It's labeled, but there's no autocomplete, so the browser can't fill it in. People with memory or motor disabilities have to type it all, every time.",
+      "fix": "Add autocomplete=\"tel\"."
+    }
+  ]
+}

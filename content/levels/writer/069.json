@@ -1,0 +1,64 @@
+{
+  "id": "writer-069",
+  "hero": "writer",
+  "world": 7,
+  "number": 9,
+  "frame": "slide",
+  "brand": "Pawsome Rescue",
+  "title": "Pawsome Rescue: slide review",
+  "prompt": "Slide review! Tap each bit of writing on this slide that would lock someone out.",
+  "accent": "#1d4f7a",
+  "deck": "Pawsome Rescue: year in review",
+  "parts": [
+    {
+      "label": "Captions for a 1-minute video on the slide",
+      "kind": "captions",
+      "text": "Captions are on, and they match every word spoken.",
+      "isProblem": false,
+      "whyItsFine": "Accurate captions. People who are Deaf or hard of hearing get the whole story."
+    },
+    {
+      "label": "Link on the slide",
+      "kind": "link",
+      "text": "Read the adoption checklist",
+      "isProblem": false,
+      "whyItsFine": "The link says where it goes, even read on its own."
+    },
+    {
+      "label": "Speaker notes",
+      "kind": "speaker-notes",
+      "text": "Pause here and ask the room which month surprised them.",
+      "isProblem": false,
+      "whyItsFine": "Notes are for you, and they're clear. Nothing here blocks anyone."
+    },
+    {
+      "label": "Slide title",
+      "kind": "slide-title",
+      "text": "Slide 4",
+      "isProblem": true,
+      "letter": "C",
+      "criterion": "2.4.6",
+      "why": "“Slide 4” tells you nothing. Screen reader users navigate decks by slide titles, and a list of “Slide 1, Slide 2, Slide 3” is a maze.",
+      "fix": "Give it a real title, like “Adoptions by month: our best year yet.”"
+    },
+    {
+      "label": "Alt text for a decorative swoosh",
+      "kind": "alt-text",
+      "text": "Purple swoosh graphic decorative element image",
+      "image": "decorative",
+      "isProblem": true,
+      "letter": "T",
+      "criterion": "1.1.1",
+      "why": "Screen readers read this out loud on every slide. It's noise, and it buries the good stuff.",
+      "fix": "Mark the swoosh as decorative so screen readers skip it."
+    },
+    {
+      "label": "Alt text for the chart",
+      "kind": "alt-text",
+      "text": "Bar chart of adoptions by month. The bars climb steadily and peak in the final month.",
+      "image": "chart",
+      "isProblem": false,
+      "whyItsFine": "It gives the takeaway, not just “chart.” That's the job of alt text."
+    }
+  ]
+}
