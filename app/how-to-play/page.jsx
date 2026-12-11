@@ -1,5 +1,6 @@
 import PageHeading from "@/components/PageHeading";
 import { MAX_HEARTS, POTION_HEALS, MAX_POTIONS, COINS_PER_FIND, FLAWLESS_BONUS } from "@/lib/game-rules";
+import { asset } from "@/lib/paths";
 
 export const metadata = { title: "How to play" };
 
@@ -41,7 +42,7 @@ export default function HowToPlayPage() {
             <h2 className="tip-card__title">
               {tip.icon && (
                 /* eslint-disable-next-line @next/next/no-img-element */
-                <img className="tip-card__icon" src={`/images/pixel/${tip.icon}.svg`} alt="" width="32" height="32" />
+                <img className="tip-card__icon" src={asset(`/images/pixel/${tip.icon}.svg`)} alt="" width="32" height="32" />
               )}
               {tip.title}
             </h2>

@@ -1,6 +1,7 @@
 /** The boss's intro, taunt and health bar. */
 import { HEROES, BOSSES, MESS_WORD } from "@/lib/heroes";
 import Moment from "@/components/Moment";
+import { asset } from "@/lib/paths";
 
 export default function BossBar({ run, health }) {
   const boss = BOSSES[run.world];
@@ -17,7 +18,7 @@ export default function BossBar({ run, health }) {
       </Moment>
       <div className="boss-bar__health">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="boss-bar__icon" src="/images/pixel/invader.svg" alt="" width="56" height="56" />
+        <img className="boss-bar__icon" src={asset("/images/pixel/invader.svg")} alt="" width="56" height="56" />
         <div className="boss-bar__meter">
           <div className="boss-bar__label"><span>{boss.name}</span><span>{left} of {health} HP</span></div>
           <div

@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useGame } from "@/components/GameProvider";
 import { HEROES, WORLD_COUNT } from "@/lib/heroes";
 import PageHeading from "@/components/PageHeading";
+import { asset } from "@/lib/paths";
 
 export default function HeroPicker() {
   const { game, dispatch, saveNote } = useGame();
@@ -28,7 +29,7 @@ export default function HeroPicker() {
           <p className="intro__note" role="status">{saveNote}</p>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="intro__portrait" src="/images/stephy/waving.webp" alt="Stephy waving hello" width="190" height="253" />
+        <img className="intro__portrait" src={asset("/images/stephy/waving.webp")} alt="Stephy waving hello" width="190" height="253" />
       </div>
 
       <div className="hero-picker__cards">

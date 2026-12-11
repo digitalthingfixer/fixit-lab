@@ -11,6 +11,7 @@ import { BOSSES, LEVELS_PER_WORLD, WORLD_COUNT } from "@/lib/heroes";
 import { isBossStep, BOSS_CHEST_COINS } from "@/lib/game-rules";
 import Moment from "@/components/Moment";
 import FindingCard from "@/components/FindingCard";
+import { asset } from "@/lib/paths";
 
 /** Stephy's fix-off ranks. */
 function rankFor(wrongTaps) {
@@ -82,7 +83,7 @@ export default function ClearCard({ level }) {
       </Moment>
       {bossDefeated && !isFinalWorld && (
         /* eslint-disable-next-line @next/next/no-img-element */
-        <img className="clear-card__chest" src="/images/pixel/chest.svg" alt="" width="64" height="64" />
+        <img className="clear-card__chest" src={asset("/images/pixel/chest.svg")} alt="" width="64" height="64" />
       )}
       <div className="button-row">{actions}</div>
 

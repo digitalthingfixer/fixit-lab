@@ -12,6 +12,7 @@ import { MAX_HEARTS } from "@/lib/game-rules";
 import ThemeToggle from "@/components/ThemeToggle";
 import CalmToggle from "@/components/CalmToggle";
 import AccountControls from "@/components/AccountControls";
+import { asset } from "@/lib/paths";
 
 const NAV_LINKS = [
   { href: "/", label: "Pick a hero" },
@@ -43,7 +44,7 @@ export default function Hud() {
       <div className="hud__bar">
         <Link className="hud__brand" href="/">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="hud__brand-image" src="/images/stephy/waving.webp" alt="" width="44" height="44" />
+          <img className="hud__brand-image" src={asset("/images/stephy/waving.webp")} alt="" width="44" height="44" />
           <span className="hud__brand-name">Fix-It Lab</span>
         </Link>
 
@@ -108,7 +109,7 @@ function Stat({ icon, value, label }) {
   return (
     <span className="stat">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="stat__icon" src={`/images/pixel/${icon}.svg`} alt="" width="24" height="24" />
+      <img className="stat__icon" src={asset(`/images/pixel/${icon}.svg`)} alt="" width="24" height="24" />
       <span className="stat__value">
         {value}
         <span className="stat__label">{label}</span>

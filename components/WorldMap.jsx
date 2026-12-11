@@ -12,6 +12,7 @@ import { clearedInWorld } from "@/lib/game-rules";
 import PageHeading from "@/components/PageHeading";
 import Dialog from "@/components/Dialog";
 import EmptyState from "@/components/EmptyState";
+import { asset } from "@/lib/paths";
 
 export default function WorldMap() {
   const { game, dispatch, isLoaded, announce } = useGame();
@@ -63,14 +64,14 @@ export default function WorldMap() {
           {beatenWorlds.map((world) => (
             <li key={world} className="badge">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className="badge__icon" src="/images/pixel/crown.svg" alt="" width="20" height="20" />
+              <img className="badge__icon" src={asset("/images/pixel/crown.svg")} alt="" width="20" height="20" />
               {BOSSES[world].name} defeated
             </li>
           ))}
           {beatenWorlds.length === WORLD_COUNT && (
             <li className="badge">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className="badge__icon" src="/images/pixel/trophy.svg" alt="" width="20" height="20" />
+              <img className="badge__icon" src={asset("/images/pixel/trophy.svg")} alt="" width="20" height="20" />
               Accessibility Champion
             </li>
           )}

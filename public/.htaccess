@@ -1,0 +1,3 @@
+# SiteGround (Apache) settings for the Fix-It Lab folder.
+# Show the game's own "not found" page for broken links inside this folder.
+ErrorDocument 404 /fix-it-lab/404.html

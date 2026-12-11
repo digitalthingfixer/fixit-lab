@@ -1,0 +1,60 @@
+# Builds Fix-It Lab and uploads it to SiteGround, into public_html/fix-it-lab,
+# so it shows up at https://stephyhogan.com/fix-it-lab/
+#
+# Runs on every push to main, and whenever you click "Run workflow" in the Actions tab.
+#
+# Needs three secrets (Settings > Secrets and variables > Actions > New repository secret):
+#   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD   (SiteGround Site Tools > Devs > FTP Accounts)
+# Use an FTP account that opens straight into public_html (the same one as the speaker site).
+# Until they're added, it only builds, so you can see that the build works.
+#
+# Optional, to switch on sign-in and saving to accounts:
+#   NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY   (see README.md)
+name: Publish to SiteGround
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      HAS_FTP: ${{ secrets.FTP_SERVER != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check the level files
+        run: npm run check-levels
+
+      - name: Build the site for the /fix-it-lab folder
+        run: npm run build
+        env:
+          BASE_PATH: /fix-it-lab
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+
+      - name: Upload to SiteGround
+        if: env.HAS_FTP == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./out/
+          server-dir: ./fix-it-lab/
+          # Only replaces files this upload put there; anything else in the folder is left alone.
+          dangerous-clean-slate: false

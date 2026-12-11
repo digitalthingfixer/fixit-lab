@@ -29,15 +29,23 @@ Accounts are optional (see below).
 
 ## Publish it
 
+**SiteGround (how it's set up now):** every push to `main` builds the game
+and uploads it to `public_html/fix-it-lab`, so it lives at
+**https://stephyhogan.com/fix-it-lab/**. See
+`.github/workflows/publish.yml`. It needs three repository secrets
+(*Settings → Secrets and variables → Actions*): `FTP_SERVER`,
+`FTP_USERNAME`, `FTP_PASSWORD`, from SiteGround *Site Tools → Devs → FTP
+Accounts*. Until they're added, the workflow only checks that the build works.
+To run it by hand: *Actions → Publish to SiteGround → Run workflow*.
+
+**Anywhere else:**
+
 ```bash
-npm run build
+npm run build                       # site at the top of a domain
+BASE_PATH=/some-folder npm run build  # site inside a folder
 ```
 
-This makes a plain static website in the `out/` folder. Upload that folder
-to any web host.
-
-**Netlify:** connect this repo and it'll use `netlify.toml` to build and publish.
-Add the two Supabase settings under *Site configuration → Environment variables*.
+That makes a plain static website in the `out/` folder. Upload it to any web host.
 
 ## Turn on accounts (optional)
 
