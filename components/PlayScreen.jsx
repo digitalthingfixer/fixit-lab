@@ -6,7 +6,6 @@
  * (announcements, confetti, the knockout dialog).
  */
 import { useEffect, useRef } from "react";
-import { useRouter } from "next/navigation";
 import { useGame } from "@/components/GameProvider";
 import { HEROES, BOSSES, BOSS_ROUND_LEVELS, LEVELS_PER_WORLD } from "@/lib/heroes";
 import { isBossStep, problemCount, MAX_HEARTS } from "@/lib/game-rules";
@@ -17,6 +16,7 @@ import BossBar from "@/components/BossBar";
 import Mockup from "@/components/mockups/Mockup";
 import Inspector from "@/components/Inspector";
 import KnockoutDialog from "@/components/KnockoutDialog";
+import EmptyState from "@/components/EmptyState";
 
 /** The level on screen: one of the hero's own, or a rival's during a boss fight. */
 function currentLevel(levels, run) {
@@ -34,14 +34,15 @@ function bossHealth(levels, run) {
 
 export default function PlayScreen({ levels }) {
   const { game, dispatch, isLoaded, announce, celebrate, showDescriptions } = useGame();
-  const router = useRouter();
   const { run } = game;
   const handledEvent = useRef(run?.lastEvent?.id); // don't replay old events after navigating back
 
-  // Nothing to play yet? Send them to the map (or the hero picker).
+  // Hero picked but no world started? Jump straight into their furthest unlocked world.
   useEffect(() => {
-    if (isLoaded && !run) router.replace(game.hero ? "/map/" : "/");
-  }, [isLoaded, run, game.hero, router]);
+    if (isLoaded && !run && game.hero) {
+      dispatch({ type: "startWorld", world: game.heroes[game.hero].unlockedWorld });
+    }
+  }, [isLoaded, run, game.hero, game.heroes, dispatch]);
 
   const level = run ? currentLevel(levels, run) : null;
 
@@ -66,7 +67,18 @@ export default function PlayScreen({ levels }) {
     }
   }, [run, level, game.hearts, announce, celebrate]);
 
-  if (!run || !level) return null;
+  if (!isLoaded) return null; // wait for saved progress before deciding what to show
+  if (!game.hero) {
+    return (
+      <EmptyState
+        title="Play"
+        message="Pick a hero first: Writer, Developer or Designer. Then the messes start."
+        linkHref="/"
+        linkText="Pick a hero"
+      />
+    );
+  }
+  if (!run || !level) return null; // starting the world; shows on the next render
 
   const hero = HEROES[run.hero];
   const boss = isBossStep(run);

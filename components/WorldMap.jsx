@@ -4,13 +4,14 @@
  * and the "Start over" button.
  */
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useGame } from "@/components/GameProvider";
 import { HEROES, BOSSES, WORLD_COUNT, LEVELS_PER_WORLD } from "@/lib/heroes";
 import { clearedInWorld } from "@/lib/game-rules";
 import PageHeading from "@/components/PageHeading";
 import Dialog from "@/components/Dialog";
+import EmptyState from "@/components/EmptyState";
 
 export default function WorldMap() {
   const { game, dispatch, isLoaded, announce } = useGame();
@@ -18,11 +19,19 @@ export default function WorldMap() {
   const [confirmReset, setConfirmReset] = useState(false);
   const resetButton = useRef(null);
 
-  // No hero yet? Pick one first.
-  useEffect(() => {
-    if (isLoaded && !game.hero) router.replace("/");
-  }, [isLoaded, game.hero, router]);
-  if (!game.hero) return null;
+  if (!isLoaded) return null; // wait for saved progress before deciding what to show
+
+  // No hero yet? Say so, and point to the hero picker.
+  if (!game.hero) {
+    return (
+      <EmptyState
+        title="World map"
+        message="Pick a hero first. Then your 10 worlds show up here."
+        linkHref="/"
+        linkText="Pick a hero"
+      />
+    );
+  }
 
   const hero = HEROES[game.hero];
   const progress = game.heroes[game.hero];
